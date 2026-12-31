@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-09-01 08:19+0100\n"
+"POT-Creation-Date: 2026-12-31 12:40+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -89,8 +89,8 @@ msgstr ""
 #. type: Plain text
 #: puzzles.but:21
 msgid ""
-"\\cfg{chm-head-end}{<link rel=\"stylesheet\" type=\"text/css\" href=\"chm."
-"css\">}"
+"\\cfg{chm-head-end}{<link rel=\"stylesheet\" type=\"text/css\" "
+"href=\"chm.css\">}"
 msgstr ""
 
 #. type: Plain text
@@ -226,24 +226,24 @@ msgstr ""
 #. type: Plain text
 #: puzzles.but:83
 msgid ""
-"The most recent versions, and \\i{source code}, can be found at "
-"\\I{website}\\W{https://www.chiark.greenend.org.uk/~sgtatham/"
-"puzzles/}\\cw{https://www.chiark.greenend.org.uk/~sgtatham/puzzles/}."
+"The most recent versions, and \\i{source code}, can be found at \\I{website}"
+"\\W{https://www.chiark.greenend.org.uk/~sgtatham/puzzles/}\\cw{https://"
+"www.chiark.greenend.org.uk/~sgtatham/puzzles/}."
 msgstr ""
 
 #. type: Plain text
 #: puzzles.but:87
 msgid ""
-"Please report \\I{feedback}\\i{bugs} to \\W{mailto:anakin@pobox."
-"com}\\cw{anakin@pobox.com}.  You might find it helpful to read this article "
+"Please report \\I{feedback}\\i{bugs} to \\W{mailto:anakin@pobox.com}"
+"\\cw{anakin@pobox.com}.  You might find it helpful to read this article "
 "before reporting a bug:"
 msgstr ""
 
 #. type: Plain text
 #: puzzles.but:89
 msgid ""
-"\\W{https://www.chiark.greenend.org.uk/~sgtatham/bugs.html}\\cw{https://www."
-"chiark.greenend.org.uk/~sgtatham/bugs.html}"
+"\\W{https://www.chiark.greenend.org.uk/~sgtatham/bugs.html}\\cw{https://"
+"www.chiark.greenend.org.uk/~sgtatham/bugs.html}"
 msgstr ""
 
 #. type: Plain text
@@ -271,14 +271,14 @@ msgstr ""
 #. type: Plain text
 #: puzzles.but:101 puzzles.but:486 puzzles.but:612 puzzles.but:664
 #: puzzles.but:725 puzzles.but:783 puzzles.but:860 puzzles.but:938
-#: puzzles.but:971 puzzles.but:1057 puzzles.but:1167 puzzles.but:1268
-#: puzzles.but:1345 puzzles.but:1405 puzzles.but:1507 puzzles.but:1564
-#: puzzles.but:1627 puzzles.but:1740 puzzles.but:1832 puzzles.but:1917
-#: puzzles.but:1999 puzzles.but:2107 puzzles.but:2209 puzzles.but:2270
-#: puzzles.but:2344 puzzles.but:2506 puzzles.but:2602 puzzles.but:2675
-#: puzzles.but:2750 puzzles.but:2845 puzzles.but:2943 puzzles.but:3004
-#: puzzles.but:3082 puzzles.but:3179 puzzles.but:3248 puzzles.but:3346
-#: puzzles.but:3431 puzzles.but:3486 puzzles.but:3548 puzzles.but:3665
+#: puzzles.but:971 puzzles.but:1057 puzzles.but:1179 puzzles.but:1298
+#: puzzles.but:1375 puzzles.but:1435 puzzles.but:1537 puzzles.but:1594
+#: puzzles.but:1658 puzzles.but:1772 puzzles.but:1864 puzzles.but:1949
+#: puzzles.but:2031 puzzles.but:2139 puzzles.but:2241 puzzles.but:2302
+#: puzzles.but:2376 puzzles.but:2538 puzzles.but:2634 puzzles.but:2707
+#: puzzles.but:2782 puzzles.but:2877 puzzles.but:2975 puzzles.but:3036
+#: puzzles.but:3114 puzzles.but:3211 puzzles.but:3280 puzzles.but:3378
+#: puzzles.but:3472 puzzles.but:3527 puzzles.but:3589 puzzles.but:3706
 msgid "\\androidmouse"
 msgstr ""
 
@@ -293,8 +293,8 @@ msgstr ""
 #: puzzles.but:109
 msgid ""
 "(On \\i{Mac OS X}, to conform with local user interface standards, these "
-"actions are situated on the \\I{File menu}\\q{File} and \\I{Edit "
-"menu}\\q{Edit} menus instead.)"
+"actions are situated on the \\I{File menu}\\q{File} and \\I{Edit menu}"
+"\\q{Edit} menus instead.)"
 msgstr ""
 
 #. type: Plain text
@@ -909,8 +909,8 @@ msgstr ""
 #. type: Plain text
 #: puzzles.but:464
 msgid ""
-"(\\e{Note:} the \\i{Windows} version of this game is called \\i\\cw{NETGAME."
-"EXE} to avoid clashing with Windows's own \\cw{NET.EXE}.)"
+"(\\e{Note:} the \\i{Windows} version of this game is called "
+"\\i\\cw{NETGAME.EXE} to avoid clashing with Windows's own \\cw{NET.EXE}.)"
 msgstr ""
 
 #. type: Plain text
@@ -1049,13 +1049,13 @@ msgstr ""
 #. type: Plain text
 #: puzzles.but:525 puzzles.but:626 puzzles.but:680 puzzles.but:742
 #: puzzles.but:802 puzzles.but:879 puzzles.but:994 puzzles.but:1088
-#: puzzles.but:1284 puzzles.but:1359 puzzles.but:1443 puzzles.but:1524
-#: puzzles.but:1586 puzzles.but:1637 puzzles.but:1784 puzzles.but:1854
-#: puzzles.but:1932 puzzles.but:2036 puzzles.but:2118 puzzles.but:2289
-#: puzzles.but:2409 puzzles.but:2549 puzzles.but:2630 puzzles.but:2691
-#: puzzles.but:2786 puzzles.but:2886 puzzles.but:2955 puzzles.but:3025
-#: puzzles.but:3117 puzzles.but:3194 puzzles.but:3273 puzzles.but:3389
-#: puzzles.but:3444 puzzles.but:3497 puzzles.but:3563 puzzles.but:3621
+#: puzzles.but:1314 puzzles.but:1389 puzzles.but:1473 puzzles.but:1554
+#: puzzles.but:1617 puzzles.but:1668 puzzles.but:1816 puzzles.but:1886
+#: puzzles.but:1964 puzzles.but:2068 puzzles.but:2150 puzzles.but:2321
+#: puzzles.but:2441 puzzles.but:2581 puzzles.but:2662 puzzles.but:2723
+#: puzzles.but:2818 puzzles.but:2918 puzzles.but:2987 puzzles.but:3057
+#: puzzles.but:3149 puzzles.but:3226 puzzles.but:3305 puzzles.but:3429
+#: puzzles.but:3485 puzzles.but:3538 puzzles.but:3604 puzzles.but:3662
 msgid "(All the actions described in \\k{common-actions} are also available.)"
 msgstr ""
 
@@ -1065,27 +1065,27 @@ msgid "\\I{parameters, for Net}Net parameters"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:530 puzzles.but:631 puzzles.but:884 puzzles.but:1289
-#: puzzles.but:1364 puzzles.but:1529 puzzles.but:1591 puzzles.but:1789
-#: puzzles.but:1859 puzzles.but:1937 puzzles.but:2041 puzzles.but:2123
-#: puzzles.but:2234 puzzles.but:2294 puzzles.but:2414 puzzles.but:2554
-#: puzzles.but:2635 puzzles.but:2791 puzzles.but:2891 puzzles.but:2960
-#: puzzles.but:3030 puzzles.but:3122 puzzles.but:3199 puzzles.but:3278
-#: puzzles.but:3394 puzzles.but:3449 puzzles.but:3502 puzzles.but:3568
-#: puzzles.but:3626 puzzles.but:3683
+#: puzzles.but:530 puzzles.but:631 puzzles.but:884 puzzles.but:1319
+#: puzzles.but:1394 puzzles.but:1559 puzzles.but:1622 puzzles.but:1821
+#: puzzles.but:1891 puzzles.but:1969 puzzles.but:2073 puzzles.but:2155
+#: puzzles.but:2266 puzzles.but:2326 puzzles.but:2446 puzzles.but:2586
+#: puzzles.but:2667 puzzles.but:2823 puzzles.but:2923 puzzles.but:2992
+#: puzzles.but:3062 puzzles.but:3154 puzzles.but:3231 puzzles.but:3310
+#: puzzles.but:3434 puzzles.but:3490 puzzles.but:3543 puzzles.but:3609
+#: puzzles.but:3667 puzzles.but:3724
 msgid ""
 "These parameters are available from the \\q{Custom...} option on the "
 "\\q{Type} menu."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:532 puzzles.but:886 puzzles.but:1217 puzzles.but:1291
-#: puzzles.but:1366 puzzles.but:1531 puzzles.but:1791 puzzles.but:1861
-#: puzzles.but:1939 puzzles.but:2043 puzzles.but:2125 puzzles.but:2236
-#: puzzles.but:2296 puzzles.but:2416 puzzles.but:2637 puzzles.but:2962
-#: puzzles.but:3032 puzzles.but:3124 puzzles.but:3201 puzzles.but:3280
-#: puzzles.but:3396 puzzles.but:3451 puzzles.but:3504 puzzles.but:3570
-#: puzzles.but:3628 puzzles.but:3685
+#: puzzles.but:532 puzzles.but:886 puzzles.but:1229 puzzles.but:1321
+#: puzzles.but:1396 puzzles.but:1561 puzzles.but:1823 puzzles.but:1893
+#: puzzles.but:1971 puzzles.but:2075 puzzles.but:2157 puzzles.but:2268
+#: puzzles.but:2328 puzzles.but:2448 puzzles.but:2669 puzzles.but:2994
+#: puzzles.but:3064 puzzles.but:3156 puzzles.but:3233 puzzles.but:3312
+#: puzzles.but:3436 puzzles.but:3492 puzzles.but:3545 puzzles.but:3611
+#: puzzles.but:3669 puzzles.but:3726
 msgid "\\e{Width}, \\e{Height}"
 msgstr ""
 
@@ -1135,7 +1135,7 @@ msgid ""
 msgstr ""
 
 #. type: e{#1}
-#: puzzles.but:563 puzzles.but:916 puzzles.but:1600
+#: puzzles.but:563 puzzles.but:916 puzzles.but:1631
 msgid "Ensure unique solution"
 msgstr ""
 
@@ -1202,8 +1202,8 @@ msgstr ""
 #. type: Plain text
 #: puzzles.but:604
 msgid ""
-"\\W{http://www3.sympatico.ca/paulscott/cube/cube.htm}\\cw{http://www3."
-"sympatico.ca/paulscott/cube/cube.htm}"
+"\\W{http://www3.sympatico.ca/paulscott/cube/cube.htm}\\cw{http://"
+"www3.sympatico.ca/paulscott/cube/cube.htm}"
 msgstr ""
 
 #. type: Plain text
@@ -1235,7 +1235,7 @@ msgid "shortcuts (keyboard), for Cube"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:614 puzzles.but:1270 puzzles.but:1347 puzzles.but:1407
+#: puzzles.but:614 puzzles.but:1300 puzzles.but:1377 puzzles.but:1437
 msgid "This game can be played with either the keyboard or the mouse."
 msgstr ""
 
@@ -1647,16 +1647,16 @@ msgstr ""
 #. type: Plain text
 #: puzzles.but:854
 msgid ""
-"\\W{https://www.nikoli.co.jp/en/puzzles/shikaku/}\\cw{https://www.nikoli.co."
-"jp/en/puzzles/shikaku/}"
+"\\W{https://www.nikoli.co.jp/en/puzzles/shikaku/}\\cw{https://"
+"www.nikoli.co.jp/en/puzzles/shikaku/}"
 msgstr ""
 
 #. type: Plain text
 #: puzzles.but:856
 msgid ""
 "\\W{https://web.archive.org/web/20041024001459/http://www.puzzle.gr.jp/"
-"puzzle/sikaku/palm/index.html.en}\\cw{https://web.archive.org/"
-"web/20041024001459/http://www.puzzle.gr.jp/puzzle/sikaku/palm/index.html.en}"
+"puzzle/sikaku/palm/index.html.en}\\cw{https://web.archive.org/web/"
+"20041024001459/http://www.puzzle.gr.jp/puzzle/sikaku/palm/index.html.en}"
 msgstr ""
 
 #. type: Plain text
@@ -1836,7 +1836,7 @@ msgid "\\I{controls, for Pattern}Pattern controls"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:973 puzzles.but:1169
+#: puzzles.but:973 puzzles.but:1181
 msgid "This game is played with the mouse."
 msgstr ""
 
@@ -1977,8 +1977,8 @@ msgstr ""
 #. type: Plain text
 #: puzzles.but:1051
 msgid ""
-"\\W{https://www.nikoli.co.jp/en/puzzles/sudoku/}\\cw{https://www.nikoli.co."
-"jp/en/puzzles/sudoku/}"
+"\\W{https://www.nikoli.co.jp/en/puzzles/sudoku/}\\cw{https://"
+"www.nikoli.co.jp/en/puzzles/sudoku/}"
 msgstr ""
 
 #. type: Plain text
@@ -2003,7 +2003,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1067 puzzles.but:2518 puzzles.but:2762
+#: puzzles.but:1067 puzzles.but:2550 puzzles.but:2794
 msgid ""
 "If you \\e{right}-click in a square and then type a number, that number will "
 "be entered in the square as a \\q{pencil mark}. You can have pencil marks "
@@ -2012,7 +2012,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1073 puzzles.but:2524 puzzles.but:2768 puzzles.but:2864
+#: puzzles.but:1073 puzzles.but:2556 puzzles.but:2800 puzzles.but:2896
 msgid ""
 "The game pays no attention to pencil marks, so exactly what you use them for "
 "is up to you: you can use them as reminders that a particular square needs "
@@ -2022,14 +2022,14 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1076 puzzles.but:2527 puzzles.but:2771 puzzles.but:2867
+#: puzzles.but:1076 puzzles.but:2559 puzzles.but:2803 puzzles.but:2899
 msgid ""
 "To erase a single pencil mark, right-click in the square and type the same "
 "number again."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1080 puzzles.but:2531 puzzles.but:2775 puzzles.but:2871
+#: puzzles.but:1080 puzzles.but:2563 puzzles.but:2807 puzzles.but:2903
 msgid ""
 "All pencil marks in a square are erased when you left-click and type a "
 "number, or when you left-click and press space. Right-clicking and pressing "
@@ -2037,7 +2037,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1086 puzzles.but:2542
+#: puzzles.but:1086 puzzles.but:2574
 msgid ""
 "Alternatively, use the cursor keys to move the mark around the grid.  "
 "Pressing the return key toggles the mark (from a normal mark to a pencil "
@@ -2164,61 +2164,81 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1165
+#: puzzles.but:1169
+msgid ""
+"You can also play the same game on various other tilings, similarly to Loopy "
+"(\\k{loopy}). In other tilings, the \\q{neighbours} of a tile are taken to "
+"be any tile that touches it, \\e{even if only at a corner}.  This means that "
+"on some grids \\dash the triangular grid, in particular \\dash a tile can "
+"have a \\e{lot} of neighbours!"
+msgstr ""
+
+#. type: Plain text
+#: puzzles.but:1175
+msgid ""
+"The simplest types of tiling \\dash squares, triangles and hexagons \\dash "
+"also have a \\q{wrapping} mode, in which the left side of the grid is "
+"considered adjacent to the right side, and the top adjacent to the bottom, "
+"similar to the \\q{Walls wrap around} option in Net (\\k{net-params})."
+msgstr ""
+
+#. type: Plain text
+#: puzzles.but:1177
 msgid "\\I{controls, for Mines}Mines controls"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1171
-msgid "If you left-click in a covered square, it will be uncovered."
+#: puzzles.but:1183
+msgid "If you left-click in a covered space, it will be uncovered."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1176
+#: puzzles.but:1188
 msgid ""
-"If you right-click in a covered square, it will place a flag which indicates "
-"that the square is believed to be a mine. Left-clicking in a marked square "
-"will not uncover it, for safety. You can right-click again to remove a mark "
-"placed in error."
-msgstr ""
-
-#. type: Plain text
-#: puzzles.but:1184
-msgid ""
-"If you left-click in an \\e{uncovered} square, it will \\q{clear around} the "
-"square. This means: if the square has exactly as many flags surrounding it "
-"as it should have mines, then all the covered squares next to it which are "
-"\\e{not} flagged will be uncovered. So once you think you know the location "
-"of all the mines around a square, you can use this function as a shortcut to "
-"avoid having to click on each of the remaining squares one by one."
-msgstr ""
-
-#. type: Plain text
-#: puzzles.but:1190
-msgid ""
-"If you uncover a square which has \\e{no} mines in the surrounding eight "
-"squares, then it is obviously safe to uncover those squares in turn, and so "
-"on if any of them also has no surrounding mines. This will be done for you "
-"automatically; so sometimes when you uncover a square, a whole new area will "
-"open up to be explored."
+"If you right-click in a covered space, it will place a flag which indicates "
+"that that space is believed to contain a mine. Left-clicking in a marked "
+"space will not uncover it, for safety. You can right-click again to remove a "
+"mark placed in error."
 msgstr ""
 
 #. type: Plain text
 #: puzzles.but:1196
 msgid ""
-"You can also use the cursor keys to move around the minefield.  Pressing the "
-"return key in a covered square uncovers it, and in an uncovered square will "
-"clear around it (so it acts as the left button), pressing the space bar in a "
-"covered square will place a flag (similarly, it acts as the right button)."
+"If you left-click in an \\e{uncovered} space, it will \\q{clear around} the "
+"space. This means: if the space has exactly as many flags surrounding it as "
+"it should have mines, then all the covered spaces next to it which are "
+"\\e{not} flagged will be uncovered. So once you think you know the location "
+"of all the mines around a space, you can use this function as a shortcut to "
+"avoid having to click on each of the remaining spaces one by one."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1198
+#: puzzles.but:1202
+msgid ""
+"If you uncover a space which has \\e{no} mines in any of the neighbouring "
+"spaces, then it is obviously safe to uncover those spaces in turn, and so on "
+"if any of them also has no surrounding mines. This will be done for you "
+"automatically; so sometimes when you uncover a space, a whole new area will "
+"open up to be explored."
+msgstr ""
+
+#. type: Plain text
+#: puzzles.but:1208
+msgid ""
+"On the default square grid, you can also use the cursor keys to move around "
+"the minefield. Pressing the return key in a covered space uncovers it, and "
+"in an uncovered space will clear around it (so it acts as the left button), "
+"pressing the space bar in a covered space will place a flag (similarly, it "
+"acts as the right button)."
+msgstr ""
+
+#. type: Plain text
+#: puzzles.but:1210
 msgid "All the actions described in \\k{common-actions} are also available."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1206
+#: puzzles.but:1218
 msgid ""
 "Even Undo is available, although you might consider it cheating to use it. "
 "If you step on a mine, the program will only reveal the mine in question "
@@ -2230,7 +2250,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1210
+#: puzzles.but:1222
 msgid ""
 "(If you really want to know the full layout of the grid, which other "
 "implementations will show you after you die, you can always use the Solve "
@@ -2238,53 +2258,45 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1212
+#: puzzles.but:1224
 msgid "\\I{parameters, for Mines}Mines parameters"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1215
+#: puzzles.but:1227
 msgid ""
 "The options available from the \\q{Custom...} option on the \\q{Type} menu "
 "are:"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1219 puzzles.but:1293 puzzles.but:1368 puzzles.but:1863
-#: puzzles.but:1941 puzzles.but:2045 puzzles.but:2238 puzzles.but:2298
-#: puzzles.but:2418 puzzles.but:2639 puzzles.but:2964 puzzles.but:3126
-#: puzzles.but:3203 puzzles.but:3282 puzzles.but:3398 puzzles.but:3630
-#: puzzles.but:3687
-msgid "Size of grid in squares."
+#: puzzles.but:1234 puzzles.but:2162
+msgid ""
+"Size of grid, measured in number of regions across and down. For square "
+"grids, it's clear how this is counted; for other types of grid you may have "
+"to think a bit to see how the dimensions are measured."
 msgstr ""
 
 #. type: e{#1}
-#: puzzles.but:1221
+#: puzzles.but:1236
 msgid "Mines"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1226
+#: puzzles.but:1241
 msgid ""
 "Number of mines in the grid. You can enter this as an absolute mine count, "
 "or alternatively you can put a \\cw{%} sign on the end in which case the "
 "game will arrange for that proportion of the squares in the grid to be mines."
 msgstr ""
 
-#. type: Plain text
-#: puzzles.but:1233
-msgid ""
-"Beware of setting the mine count too high. At very high densities, the "
-"program may spend forever searching for a solvable grid."
-msgstr ""
-
 #. type: e{#1}
-#: puzzles.but:1235 puzzles.but:1309
+#: puzzles.but:1243 puzzles.but:1339
 msgid "Ensure solubility"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1240
+#: puzzles.but:1248
 msgid ""
 "When this option is enabled (as it is by default), Mines will ensure that "
 "the entire grid can be fully deduced starting from the initial open space. "
@@ -2292,18 +2304,61 @@ msgid ""
 "switch off this option."
 msgstr ""
 
+#. type: e{#1}
+#: puzzles.but:1250 puzzles.but:2164
+msgid "Grid type"
+msgstr ""
+
 #. type: Plain text
-#: puzzles.but:1243
+#: puzzles.but:1253
+msgid ""
+"Allows you to choose between a selection of types of tiling. Some are more "
+"regular than others!"
+msgstr ""
+
+#. type: Plain text
+#: puzzles.but:1255
+msgid "\\I{preferences, for Mines}Mines user preferences"
+msgstr ""
+
+#. type: Plain text
+#: puzzles.but:1258
+msgid ""
+"On platforms that support user preferences, the \\q{Preferences} option on "
+"the \\q{Game} menu will let you configure the following setting:"
+msgstr ""
+
+#. type: Plain text
+#: puzzles.but:1266
+msgid ""
+"\\q{Highlight adjacent flags when clicking on a clue}. This is off by "
+"default. When it's turned on, left-clicking in an \\e{uncovered} space (to "
+"clear around it) will temporarily highlight all the flagged spaces that are "
+"already neighbours of the space you clicked on, until you release the "
+"button. This makes it easier to count them, and work out how many more mines "
+"you expect to find in the remaining covered neighbours of the space."
+msgstr ""
+
+#. type: Plain text
+#: puzzles.but:1270
+msgid ""
+"(If there \\e{are} any more mines to be found, then the left-click will not "
+"open any squares, so the only effect of the click is to display the "
+"highlights temporarily.)"
+msgstr ""
+
+#. type: Plain text
+#: puzzles.but:1273
 msgid "\\i{Same Game}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1245
+#: puzzles.but:1275
 msgid "\\cfg{winhelp-topic}{games.samegame}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1250
+#: puzzles.but:1280
 msgid ""
 "You have a grid of coloured squares, which you have to clear by highlighting "
 "contiguous regions of more than one coloured square; the larger the region "
@@ -2311,14 +2366,14 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1254
+#: puzzles.but:1284
 msgid ""
 "If you clear the grid you win. If you end up with nothing but single squares "
 "(i.e., there are no more clickable regions left) you lose."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1258
+#: puzzles.but:1288
 msgid ""
 "Removing a region causes the rest of the grid to shuffle up: blocks that are "
 "suspended will fall down (first), and then empty columns are filled from the "
@@ -2326,59 +2381,59 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1260
+#: puzzles.but:1290
 msgid "Same Game was contributed to this collection by James Harvey."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1262
+#: puzzles.but:1292
 msgid "\\i{Same Game controls}"
 msgstr ""
 
 #. type: IM{#1}
-#: puzzles.but:1263 puzzles.but:1264 puzzles.but:1265
+#: puzzles.but:1293 puzzles.but:1294 puzzles.but:1295
 msgid "Same Game controls"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:1263
+#: puzzles.but:1293
 #, no-wrap
 msgid "controls, for Same Game"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:1264
+#: puzzles.but:1294
 #, no-wrap
 msgid "keys, for Same Game"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:1265
+#: puzzles.but:1295
 #, no-wrap
 msgid "shortcuts (keyboard), for Same Game"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1273
+#: puzzles.but:1303
 msgid ""
 "If you left-click an unselected region, it becomes selected (possibly "
 "clearing the current selection)."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1276
+#: puzzles.but:1306
 msgid ""
 "If you left-click the selected region, it will be removed (and the rest of "
 "the grid shuffled immediately)."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1278
+#: puzzles.but:1308
 msgid "If you right-click the selected region, it will be unselected."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1282
+#: puzzles.but:1312
 msgid ""
 "The cursor keys move a cursor around the grid. Pressing the Space or Enter "
 "keys while the cursor is in an unselected region selects it; pressing Space "
@@ -2386,17 +2441,25 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1286
+#: puzzles.but:1316
 msgid "\\I{parameters, for Same Game}Same Game parameters"
 msgstr ""
 
+#. type: Plain text
+#: puzzles.but:1323 puzzles.but:1398 puzzles.but:1895 puzzles.but:1973
+#: puzzles.but:2077 puzzles.but:2270 puzzles.but:2330 puzzles.but:2450
+#: puzzles.but:2671 puzzles.but:2996 puzzles.but:3158 puzzles.but:3235
+#: puzzles.but:3314 puzzles.but:3438 puzzles.but:3671 puzzles.but:3728
+msgid "Size of grid in squares."
+msgstr ""
+
 #. type: e{#1}
-#: puzzles.but:1295
+#: puzzles.but:1325
 msgid "No. of colours"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1299
+#: puzzles.but:1329
 msgid ""
 "Number of different colours used to fill the grid; the more colours, the "
 "fewer large regions of colour and thus the more difficult it is to "
@@ -2404,12 +2467,12 @@ msgid ""
 msgstr ""
 
 #. type: e{#1}
-#: puzzles.but:1301
+#: puzzles.but:1331
 msgid "Scoring system"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1307
+#: puzzles.but:1337
 msgid ""
 "Controls the precise mechanism used for scoring. With the default system, "
 "\\q{(n-2)^2}, only regions of three squares or more will score any points at "
@@ -2418,14 +2481,14 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1312
+#: puzzles.but:1342
 msgid ""
 "If this option is ticked (the default state), generated grids will be "
 "guaranteed to have at least one solution."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1324
+#: puzzles.but:1354
 msgid ""
 "If you turn it off, the game generator will not try to guarantee soluble "
 "grids; it will, however, still ensure that there are at least 2 squares of "
@@ -2436,17 +2499,17 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1327
+#: puzzles.but:1357
 msgid "\\i{Flip}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1329
+#: puzzles.but:1359
 msgid "\\cfg{winhelp-topic}{games.flip}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1334
+#: puzzles.but:1364
 msgid ""
 "You have a grid of squares, some light and some dark. Your aim is to light "
 "all the squares up at the same time. You can choose any square and flip its "
@@ -2455,49 +2518,49 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1337
+#: puzzles.but:1367
 msgid ""
 "Each square contains a small diagram showing which other squares change when "
 "you flip it."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1339
+#: puzzles.but:1369
 msgid "\\i{Flip controls}"
 msgstr ""
 
 #. type: IM{#1}
-#: puzzles.but:1340 puzzles.but:1341 puzzles.but:1342
+#: puzzles.but:1370 puzzles.but:1371 puzzles.but:1372
 msgid "Flip controls"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:1340
+#: puzzles.but:1370
 #, no-wrap
 msgid "controls, for Flip"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:1341
+#: puzzles.but:1371
 #, no-wrap
 msgid "keys, for Flip"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:1342
+#: puzzles.but:1372
 #, no-wrap
 msgid "shortcuts (keyboard), for Flip"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1351
+#: puzzles.but:1381
 msgid ""
 "Left-click in a square to flip it and its associated squares, or use the "
 "cursor keys to choose a square and the space bar or Enter key to flip."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1357
+#: puzzles.but:1387
 msgid ""
 "If you use the \\q{Solve} function on this game, it will mark some of the "
 "squares in red. If you click once in every square with a red mark, the game "
@@ -2507,17 +2570,17 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1361
+#: puzzles.but:1391
 msgid "\\I{parameters, for flip}Flip parameters"
 msgstr ""
 
 #. type: e{#1}
-#: puzzles.but:1370
+#: puzzles.but:1400
 msgid "Shape type"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1377
+#: puzzles.but:1407
 msgid ""
 "This control determines the shape of the region which is flipped by clicking "
 "in any given square. The default setting, \\q{Crosses}, causes every square "
@@ -2527,24 +2590,24 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1380
+#: puzzles.but:1410
 msgid "\\i{Guess}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1382
+#: puzzles.but:1412
 msgid "\\cfg{winhelp-topic}{games.guess}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1386
+#: puzzles.but:1416
 msgid ""
 "You have a set of coloured pegs, and have to reproduce a predetermined "
 "sequence of them (chosen by the computer) within a certain number of guesses."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1390
+#: puzzles.but:1420
 msgid ""
 "Each guess gets marked with the number of correctly-coloured pegs in the "
 "correct places (in black), and also the number of correctly-coloured pegs in "
@@ -2552,7 +2615,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1395
+#: puzzles.but:1425
 msgid ""
 "This game is also known (and marketed, by Hasbro, mainly) as a board game "
 "\\q{\\i{Mastermind}}, with 6 colours, 4 pegs per row, and 10 guesses. "
@@ -2561,40 +2624,40 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1397
+#: puzzles.but:1427
 msgid "Guess was contributed to this collection by James Harvey."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1399
+#: puzzles.but:1429
 msgid "\\i{Guess controls}"
 msgstr ""
 
 #. type: IM{#1}
-#: puzzles.but:1400 puzzles.but:1401 puzzles.but:1402
+#: puzzles.but:1430 puzzles.but:1431 puzzles.but:1432
 msgid "Guess controls"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:1400
+#: puzzles.but:1430
 #, no-wrap
 msgid "controls, for Guess"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:1401
+#: puzzles.but:1431
 #, no-wrap
 msgid "keys, for Guess"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:1402
+#: puzzles.but:1432
 #, no-wrap
 msgid "shortcuts (keyboard), for Guess"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1412
+#: puzzles.but:1442
 msgid ""
 "With the mouse, drag a coloured peg from the tray on the left-hand side to "
 "its required position in the current guess; pegs may also be dragged from "
@@ -2603,14 +2666,14 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1416
+#: puzzles.but:1446
 msgid ""
 "Right-clicking in the current guess adds a \\q{hold} marker; pegs that have "
 "hold markers will be automatically added to the next guess after marking."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1422
+#: puzzles.but:1452
 msgid ""
 "Alternatively, with the keyboard, the up and down cursor keys can be used to "
 "select a peg colour, the left and right keys to select a peg position, and "
@@ -2619,7 +2682,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1427
+#: puzzles.but:1457
 msgid ""
 "The number keys can also be used to insert pegs: \\q{1} inserts the top-most "
 "colour, \\q{2} the second one, and so forth.  These also move the peg cursor "
@@ -2627,14 +2690,14 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1431
+#: puzzles.but:1461
 msgid ""
 "Pressing \\q{h} or \\q{?} will fill the current guess with a suggested "
 "guess.  Using this is not recommended for 10 or more pegs as it is slow."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1437
+#: puzzles.but:1467
 msgid ""
 "When the guess is complete, the smaller feedback pegs will be highlighted; "
 "clicking on these (or moving the peg cursor to them with the arrow keys and "
@@ -2643,7 +2706,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1441
+#: puzzles.but:1471
 msgid ""
 "If you correctly position all the pegs the solution will be displayed below; "
 "if you run out of guesses (or select \\q{Solve...}) the solution will also "
@@ -2651,12 +2714,12 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1445
+#: puzzles.but:1475
 msgid "\\I{parameters, for Guess}Guess parameters"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1449
+#: puzzles.but:1479
 msgid ""
 "These parameters are available from the \\q{Custom...} option on the "
 "\\q{Type} menu. The default game matches the parameters for the board game "
@@ -2664,43 +2727,43 @@ msgid ""
 msgstr ""
 
 #. type: e{#1}
-#: puzzles.but:1451 puzzles.but:3508
+#: puzzles.but:1481 puzzles.but:3549
 msgid "Colours"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1454
+#: puzzles.but:1484
 msgid ""
 "Number of colours the solution is chosen from; from 2 to 10 (more is harder)."
 msgstr ""
 
 #. type: e{#1}
-#: puzzles.but:1456
+#: puzzles.but:1486
 msgid "Pegs per guess"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1458
+#: puzzles.but:1488
 msgid "Number of pegs per guess (more is harder)."
 msgstr ""
 
 #. type: e{#1}
-#: puzzles.but:1460
+#: puzzles.but:1490
 msgid "Guesses"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1462
+#: puzzles.but:1492
 msgid "Number of guesses you have to find the solution in (fewer is harder)."
 msgstr ""
 
 #. type: e{#1}
-#: puzzles.but:1464
+#: puzzles.but:1494
 msgid "Allow blanks"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1468
+#: puzzles.but:1498
 msgid ""
 "Allows blank pegs to be given as part of a guess (makes it easier, because "
 "you know that those will never be counted as part of the solution). This is "
@@ -2708,19 +2771,19 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1475
+#: puzzles.but:1505
 msgid ""
 "Note that this doesn't allow blank pegs in the solution; if you really "
 "wanted that, use one extra colour."
 msgstr ""
 
 #. type: e{#1}
-#: puzzles.but:1477
+#: puzzles.but:1507
 msgid "Allow duplicates"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1481
+#: puzzles.but:1511
 msgid ""
 "Allows the solution (and the guesses) to contain colours more than once; "
 "this increases the search space (making things harder), and is turned on by "
@@ -2728,12 +2791,12 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1483
+#: puzzles.but:1513
 msgid "\\I{preferences, for Guess}Guess user preferences"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1488
+#: puzzles.but:1518
 msgid ""
 "On platforms that support user preferences, the \\q{Preferences} option on "
 "the \\q{Game} menu will let you configure whether pegs are labelled with "
@@ -2741,17 +2804,17 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1491
+#: puzzles.but:1521
 msgid "\\i{Pegs}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1493
+#: puzzles.but:1523
 msgid "\\cfg{winhelp-topic}{games.pegs}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1498
+#: puzzles.but:1528
 msgid ""
 "A number of pegs are placed in holes on a board. You can remove a peg by "
 "jumping an adjacent peg over it (horizontally or vertically)  to a vacant "
@@ -2760,30 +2823,30 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1501
+#: puzzles.but:1531
 msgid ""
 "This game, best known as \\I{Solitaire, Peg}\\q{Peg Solitaire}, is possibly "
 "one of the oldest puzzle games still commonly known."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1503
+#: puzzles.but:1533
 msgid "\\i{Pegs controls}"
 msgstr ""
 
 #. type: IM{#1}
-#: puzzles.but:1504
+#: puzzles.but:1534
 msgid "Pegs controls"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:1504
+#: puzzles.but:1534
 #, no-wrap
 msgid "controls, for Pegs"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1513
+#: puzzles.but:1543
 msgid ""
 "To move a peg, drag it with the mouse from its current position to its final "
 "position. If the final position is exactly two holes away from the initial "
@@ -2793,7 +2856,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1517
+#: puzzles.but:1547
 msgid ""
 "Vacant spaces which you can move a peg into are marked with holes. A space "
 "with no peg and no hole is not available for moving at all: it is an "
@@ -2801,7 +2864,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1522
+#: puzzles.but:1552
 msgid ""
 "You can also use the cursor keys to move a position indicator around the "
 "board. Pressing the return key while over a peg, followed by a cursor key, "
@@ -2809,22 +2872,22 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1526
+#: puzzles.but:1556
 msgid "\\I{parameters, for Pegs}Pegs parameters"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1533
+#: puzzles.but:1563
 msgid "Size of grid in holes."
 msgstr ""
 
 #. type: e{#1}
-#: puzzles.but:1535
+#: puzzles.but:1565
 msgid "Board type"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1543
+#: puzzles.but:1573
 msgid ""
 "Controls whether you are given a board of a standard shape or a randomly "
 "generated shape. The two standard shapes currently supported are \\q{Cross} "
@@ -2835,17 +2898,17 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1546
+#: puzzles.but:1576
 msgid "\\i{Dominosa}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1548
+#: puzzles.but:1578
 msgid "\\cfg{winhelp-topic}{games.dominosa}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1555
+#: puzzles.but:1585
 msgid ""
 "A normal set of dominoes \\dash that is, one instance of every (unordered) "
 "pair of numbers from 0 to 6 \\dash has been arranged irregularly into a "
@@ -2855,30 +2918,30 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1558
+#: puzzles.but:1588
 msgid ""
 "This puzzle is widely credited to O. S. Adler, and takes part of its name "
 "from those initials."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1560
+#: puzzles.but:1590
 msgid "\\i{Dominosa controls}"
 msgstr ""
 
 #. type: IM{#1}
-#: puzzles.but:1561
+#: puzzles.but:1591
 msgid "Dominosa controls"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:1561
+#: puzzles.but:1591
 #, no-wrap
 msgid "controls, for Dominosa"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1569
+#: puzzles.but:1599
 msgid ""
 "Left-clicking between any two adjacent numbers places a domino covering "
 "them, or removes one if it is already present. Trying to place a domino "
@@ -2886,7 +2949,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1574
+#: puzzles.but:1604
 msgid ""
 "Right-clicking between two adjacent numbers draws a line between them, which "
 "you can use to remind yourself that you know those two numbers are \\e{not} "
@@ -2894,7 +2957,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1580
+#: puzzles.but:1610
 msgid ""
 "You can also use the cursor keys to move a cursor around the grid.  When the "
 "cursor is half way between two adjacent numbers, pressing the return key "
@@ -2904,25 +2967,26 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1584
+#: puzzles.but:1615
 msgid ""
-"Pressing a number key will highlight all occurrences of that number. "
-"Pressing that number again will clear the highlighting. Up to two different "
-"numbers can be highlighted at any given time."
+"Pressing a number key or right-clicking on a number will highlight all "
+"occurrences of that number. Pressing or right-clicking that number again "
+"will clear the highlighting. Up to two different numbers can be highlighted "
+"at any given time."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1588
+#: puzzles.but:1619
 msgid "\\I{parameters, for Dominosa}Dominosa parameters"
 msgstr ""
 
 #. type: e{#1}
-#: puzzles.but:1593
+#: puzzles.but:1624
 msgid "Maximum number on dominoes"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1598
+#: puzzles.but:1629
 msgid ""
 "Controls the size of the puzzle, by controlling the size of the set of "
 "dominoes used to make it. Dominoes with numbers going up to N will give rise "
@@ -2931,7 +2995,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1607
+#: puzzles.but:1638
 msgid ""
 "Normally, Dominosa will make sure that the puzzles it presents have only one "
 "solution. Puzzles with ambiguous sections can be more difficult and "
@@ -2942,17 +3006,17 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1610
+#: puzzles.but:1641
 msgid "\\i{Untangle}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1612
+#: puzzles.but:1643
 msgid "\\cfg{winhelp-topic}{games.untangle}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1616
+#: puzzles.but:1647
 msgid ""
 "You are given a number of points, some of which have lines drawn between "
 "them. You can move the points about arbitrarily; your aim is to position the "
@@ -2960,42 +3024,42 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1619
+#: puzzles.but:1650
 msgid ""
 "I originally saw this in the form of a Flash game called \\i{Planarity} "
 "\\k{Planarity}, written by John Tantalo."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1621
+#: puzzles.but:1652
 msgid "\\W{http://planarity.net}\\cw{http://planarity.net}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1623
+#: puzzles.but:1654
 msgid "\\i{Untangle controls}"
 msgstr ""
 
 #. type: IM{#1}
-#: puzzles.but:1624
+#: puzzles.but:1655
 msgid "Untangle controls"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:1624
+#: puzzles.but:1655
 #, no-wrap
 msgid "controls, for Untangle"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1630
+#: puzzles.but:1661
 msgid ""
 "To move a point, click on it with the left mouse button and drag it into a "
 "new position."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1635
+#: puzzles.but:1666
 msgid ""
 "The cursor keys may also be used to navigate amongst the points. Pressing "
 "the Enter key will toggle dragging the currently-highlighted point. Pressing "
@@ -3003,41 +3067,41 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1639
+#: puzzles.but:1670
 msgid "\\I{parameters, for Untangle}Untangle parameters"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1642
+#: puzzles.but:1673
 msgid ""
 "There is only one parameter available from the \\q{Custom...} option on the "
 "\\q{Type} menu:"
 msgstr ""
 
 #. type: e{#1}
-#: puzzles.but:1644
+#: puzzles.but:1675
 msgid "Number of points"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1647
+#: puzzles.but:1678
 msgid ""
 "Controls the size of the puzzle, by specifying the number of points in the "
 "generated graph."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1650
+#: puzzles.but:1681
 msgid "\\i{Black Box}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1652
+#: puzzles.but:1683
 msgid "\\cfg{winhelp-topic}{games.blackbox}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1656
+#: puzzles.but:1687
 msgid ""
 "A number of balls are hidden in a rectangular arena. You have to deduce the "
 "positions of the balls by firing lasers positioned at the edges of the arena "
@@ -3045,7 +3109,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1660
+#: puzzles.but:1691
 msgid ""
 "Beams will travel straight from their origin until they hit the opposite "
 "side of the arena (at which point they emerge), unless affected by balls in "
@@ -3053,35 +3117,35 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1664
+#: puzzles.but:1695
 msgid ""
 "A beam that hits a ball head-on is absorbed and will never re-emerge. This "
 "includes beams that meet a ball on the first rank of the arena."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1667
+#: puzzles.but:1698
 msgid ""
 "A beam with a ball in its front-left square and no ball ahead of it gets "
 "deflected 90 degrees to the right."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1670
+#: puzzles.but:1701
 msgid ""
 "A beam with a ball in its front-right square and no ball ahead of it gets "
 "similarly deflected to the left."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1673
+#: puzzles.but:1704
 msgid ""
 "A beam that would re-emerge from its entry location is considered to be "
 "\\q{reflected}."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1677
+#: puzzles.but:1708
 msgid ""
 "A beam which would get deflected before entering the arena by a ball to the "
 "front-left or front-right of its entry point is also considered to be "
@@ -3089,7 +3153,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1682
+#: puzzles.but:1713
 msgid ""
 "Beams that are reflected appear as a \\q{R}; beams that hit balls head-on "
 "appear as \\q{H}. Otherwise, a number appears at the firing point and the "
@@ -3097,7 +3161,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1686
+#: puzzles.but:1717
 msgid ""
 "You can place guesses as to the location of the balls, based on the entry "
 "and exit patterns of the beams; once you have placed enough balls a button "
@@ -3105,68 +3169,68 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1689
+#: puzzles.but:1720
 msgid ""
 "Here is a diagram showing how the positions of balls can create each of the "
 "beam behaviours shown above:"
 msgstr ""
 
 #. type: c
-#: puzzles.but:1690
+#: puzzles.but:1721
 #, no-wrap
 msgid "1 R H R"
 msgstr ""
 
 #. type: c
-#: puzzles.but:1691
+#: puzzles.but:1722
 #, no-wrap
 msgid "· · O · O · · ·"
 msgstr ""
 
 #. type: c
-#: puzzles.but:1692
+#: puzzles.but:1723
 #, no-wrap
 msgid "2 · · · · · · · · 3"
 msgstr ""
 
 #. type: c
-#: puzzles.but:1693 puzzles.but:1694
+#: puzzles.but:1724 puzzles.but:1725
 #, no-wrap
 msgid "· · · · · · · ·"
 msgstr ""
 
 #. type: c
-#: puzzles.but:1695
+#: puzzles.but:1726
 #, no-wrap
 msgid "3 · · · · · · · ·"
 msgstr ""
 
 #. type: c
-#: puzzles.but:1696
+#: puzzles.but:1727
 #, no-wrap
 msgid "· · · · · · O ·"
 msgstr ""
 
 #. type: c
-#: puzzles.but:1697
+#: puzzles.but:1728
 #, no-wrap
 msgid "H · · · · · · · ·"
 msgstr ""
 
 #. type: c
-#: puzzles.but:1698
+#: puzzles.but:1729
 #, no-wrap
 msgid "· · · · · O · ·"
 msgstr ""
 
 #. type: c
-#: puzzles.but:1699
+#: puzzles.but:1730
 #, no-wrap
 msgid "1 2   R R"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1705
+#: puzzles.but:1736
 msgid ""
 "As shown, it is possible for a beam to receive multiple reflections before "
 "re-emerging (see turn 3). Similarly, a beam may be reflected (possibly more "
@@ -3175,7 +3239,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1710
+#: puzzles.but:1741
 msgid ""
 "Note that any layout with more than 4 balls may have a non-unique solution.  "
 "The following diagram illustrates this; if you know the board contains 5 "
@@ -3184,31 +3248,31 @@ msgid ""
 msgstr ""
 
 #. type: c
-#: puzzles.but:1711 puzzles.but:1720
+#: puzzles.but:1742 puzzles.but:1751
 #, no-wrap
 msgid "— — — — — — — —"
 msgstr ""
 
 #. type: c
-#: puzzles.but:1712 puzzles.but:1713 puzzles.but:1718 puzzles.but:1719
+#: puzzles.but:1743 puzzles.but:1744 puzzles.but:1749 puzzles.but:1750
 #, no-wrap
 msgid "| · · · · · · · · |"
 msgstr ""
 
 #. type: c
-#: puzzles.but:1714 puzzles.but:1717
+#: puzzles.but:1745 puzzles.but:1748
 #, no-wrap
 msgid "| · · O · · O · · |"
 msgstr ""
 
 #. type: c
-#: puzzles.but:1715 puzzles.but:1716
+#: puzzles.but:1746 puzzles.but:1747
 #, no-wrap
 msgid "| · · · x x · · · |"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1728
+#: puzzles.but:1759
 msgid ""
 "For this reason, when you have your guesses checked, the game will check "
 "that your solution \\e{produces the same results} as the computer's, rather "
@@ -3218,43 +3282,44 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1732
+#: puzzles.but:1764
 msgid ""
-"Acornsoft published versions of Black Box for the Acorn Atom and the BBC "
-"Microcomputer in the early 1980s.  The puzzle was contributed to this "
-"collection by James Harvey."
+"Black Box was created by Eric Solomon and originally published as a board "
+"game by Waddingtons in 1977. Acornsoft published versions for the Acorn Atom "
+"and the BBC Microcomputer in the early 1980s.  The puzzle was contributed to "
+"this collection by James Harvey."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1734
+#: puzzles.but:1766
 msgid "\\i{Black Box controls}"
 msgstr ""
 
 #. type: IM{#1}
-#: puzzles.but:1735 puzzles.but:1736 puzzles.but:1737
+#: puzzles.but:1767 puzzles.but:1768 puzzles.but:1769
 msgid "Black Box controls"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:1735
+#: puzzles.but:1767
 #, no-wrap
 msgid "controls, for Black Box"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:1736
+#: puzzles.but:1768
 #, no-wrap
 msgid "keys, for Black Box"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:1737
+#: puzzles.but:1769
 #, no-wrap
 msgid "shortcuts (keyboard), for Black Box"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1746
+#: puzzles.but:1778
 msgid ""
 "To fire a laser beam, left-click in a square around the edge of the arena. "
 "The results will be displayed immediately. Clicking or holding the left "
@@ -3263,14 +3328,14 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1750
+#: puzzles.but:1782
 msgid ""
 "To guess the location of a ball, left-click within the arena and a black "
 "circle will appear marking the guess; click again to remove the guessed ball."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1755
+#: puzzles.but:1787
 msgid ""
 "Locations in the arena may be locked against modification by right-clicking; "
 "whole rows and columns may be similarly locked by right-clicking in the "
@@ -3278,7 +3343,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1759
+#: puzzles.but:1791
 msgid ""
 "The cursor keys may also be used to move around the grid. Pressing the Enter "
 "key will fire a laser or add a new ball-location guess, and pressing Space "
@@ -3286,7 +3351,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1763
+#: puzzles.but:1795
 msgid ""
 "When an appropriate number of balls have been guessed, a button will appear "
 "at the top-left corner of the grid; clicking that (with mouse or cursor) "
@@ -3294,7 +3359,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1772
+#: puzzles.but:1804
 msgid ""
 "If you click the \\q{check} button and your guesses are not correct, the "
 "game will show you the minimum information necessary to demonstrate this to "
@@ -3306,7 +3371,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1782
+#: puzzles.but:1814
 msgid ""
 "If you decide to give up completely, you can select Solve to reveal the "
 "actual ball positions. At this point, correctly-placed balls will be "
@@ -3319,24 +3384,24 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1786
+#: puzzles.but:1818
 msgid "\\I{parameters, for Black Box}Black Box parameters"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1794
+#: puzzles.but:1826
 msgid ""
 "Size of grid in squares. There are 2 \\by \\e{Width} \\by \\e{Height} lasers "
 "per grid, two per row and two per column."
 msgstr ""
 
 #. type: e{#1}
-#: puzzles.but:1796
+#: puzzles.but:1828
 msgid "No. of balls"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1803
+#: puzzles.but:1835
 msgid ""
 "Number of balls to place in the grid. This can be a single number, or a "
 "range (separated with a hyphen, like \\q{2-6}), and determines the number of "
@@ -3347,17 +3412,17 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1806
+#: puzzles.but:1838
 msgid "\\i{Slant}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1808
+#: puzzles.but:1840
 msgid "\\cfg{winhelp-topic}{games.slant}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1812
+#: puzzles.but:1844
 msgid ""
 "You have a grid of squares. Your aim is to draw a diagonal line through each "
 "square, and choose which way each line slants so that the following "
@@ -3365,12 +3430,12 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1814
+#: puzzles.but:1846
 msgid "The diagonal lines never form a loop."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1820
+#: puzzles.but:1852
 msgid ""
 "Any point with a circled number has precisely that many lines meeting at it. "
 "(Thus, a 4 is the centre of a cross shape, whereas a zero is the centre of a "
@@ -3380,35 +3445,35 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1822
+#: puzzles.but:1854
 msgid "Credit for this puzzle goes to \\i{Nikoli} \\k{nikoli-slant}."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1826
+#: puzzles.but:1858
 msgid ""
-"\\W{https://www.nikoli.co.jp/ja/puzzles/gokigen_naname/}\\cw{https://www."
-"nikoli.co.jp/ja/puzzles/gokigen_naname/} (in Japanese)"
+"\\W{https://www.nikoli.co.jp/ja/puzzles/gokigen_naname/}\\cw{https://"
+"www.nikoli.co.jp/ja/puzzles/gokigen_naname/} (in Japanese)"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1828
+#: puzzles.but:1860
 msgid "\\i{Slant controls}"
 msgstr ""
 
 #. type: IM{#1}
-#: puzzles.but:1829
+#: puzzles.but:1861
 msgid "Slant controls"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:1829
+#: puzzles.but:1861
 #, no-wrap
 msgid "controls, for Slant"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1838
+#: puzzles.but:1870
 msgid ""
 "Left-clicking in a blank square will place a \\cw{\\\\} in it (a line "
 "leaning to the left, i.e. running from the top left of the square to the "
@@ -3417,7 +3482,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1845
+#: puzzles.but:1877
 msgid ""
 "Continuing to click either button will cycle between the three possible "
 "square contents. Thus, if you left-click repeatedly in a blank square it "
@@ -3428,7 +3493,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1852
+#: puzzles.but:1884
 msgid ""
 "You can also use the cursor keys to move around the grid. Pressing the "
 "return or space keys will place a \\cw{\\\\} or a \\cw{/}, respectively, and "
@@ -3438,20 +3503,20 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1856
+#: puzzles.but:1888
 msgid "\\I{parameters, for Slant}Slant parameters"
 msgstr ""
 
 #. type: e{#1}
-#: puzzles.but:1865 puzzles.but:1961 puzzles.but:2051 puzzles.but:2142
-#: puzzles.but:2300 puzzles.but:2420 puzzles.but:2564 puzzles.but:2641
-#: puzzles.but:2799 puzzles.but:2899 puzzles.but:2966 puzzles.but:3043
-#: puzzles.but:3284 puzzles.but:3400 puzzles.but:3456 puzzles.but:3574
+#: puzzles.but:1897 puzzles.but:1993 puzzles.but:2083 puzzles.but:2174
+#: puzzles.but:2332 puzzles.but:2452 puzzles.but:2596 puzzles.but:2673
+#: puzzles.but:2831 puzzles.but:2931 puzzles.but:2998 puzzles.but:3075
+#: puzzles.but:3316 puzzles.but:3440 puzzles.but:3497 puzzles.but:3615
 msgid "Difficulty"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1874
+#: puzzles.but:1906
 msgid ""
 "Controls the difficulty of the generated puzzle. At Hard level, you are "
 "required to do deductions based on knowledge of \\e{relationships} between "
@@ -3463,12 +3528,12 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1876
+#: puzzles.but:1908
 msgid "\\I{preferences, for Slant}Slant user preferences"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1880 puzzles.but:3209
+#: puzzles.but:1912 puzzles.but:3241
 msgid ""
 "On platforms that support user preferences, the \\q{Preferences} option on "
 "the \\q{Game} menu will let you configure which way round the mouse buttons "
@@ -3476,17 +3541,17 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1883
+#: puzzles.but:1915
 msgid "\\i{Light Up}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1885
+#: puzzles.but:1917
 msgid "\\cfg{winhelp-topic}{games.lightup}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1889
+#: puzzles.but:1921
 msgid ""
 "You have a grid of squares. Some are filled in black; some of the black "
 "squares are numbered. Your aim is to \\q{light up} all the empty squares by "
@@ -3494,75 +3559,75 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1893
+#: puzzles.but:1925
 msgid ""
 "Each light bulb illuminates the square it is on, plus all squares in line "
 "with it horizontally or vertically unless a black square is blocking the way."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1895
+#: puzzles.but:1927
 msgid "To win the game, you must satisfy the following conditions:"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1897
+#: puzzles.but:1929
 msgid "All non-black squares are lit."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1899
+#: puzzles.but:1931
 msgid "No light is lit by another light."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1902
+#: puzzles.but:1934
 msgid ""
 "All numbered black squares have exactly that number of lights adjacent to "
 "them (in the four squares above, below, and to the side)."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1904
+#: puzzles.but:1936
 msgid ""
 "Non-numbered black squares may have any number of lights adjacent to them."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1906
+#: puzzles.but:1938
 msgid "Credit for this puzzle goes to \\i{Nikoli} \\k{nikoli-lightup}."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1908
+#: puzzles.but:1940
 msgid "Light Up was contributed to this collection by James Harvey."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1911
+#: puzzles.but:1943
 msgid ""
 "\\W{https://www.nikoli.co.jp/en/puzzles/akari/}\\cw{https://www.nikoli.co.jp/"
 "en/puzzles/akari/}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1913
+#: puzzles.but:1945
 msgid "\\i{Light Up controls}"
 msgstr ""
 
 #. type: IM{#1}
-#: puzzles.but:1914
+#: puzzles.but:1946
 msgid "Light Up controls"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:1914
+#: puzzles.but:1946
 #, no-wrap
 msgid "controls, for Light Up"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1921
+#: puzzles.but:1953
 msgid ""
 "Left-clicking in a non-black square will toggle the presence of a light in "
 "that square. Right-clicking in a non-black square toggles a mark there to "
@@ -3571,14 +3636,14 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1923
+#: puzzles.but:1955
 msgid ""
 "You may not place a light in a marked square, nor place a mark in a lit "
 "square."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1927
+#: puzzles.but:1959
 msgid ""
 "The game will highlight obvious errors in red. Lights lit by other lights "
 "are highlighted in this way, as are numbered squares which do not (or "
@@ -3586,29 +3651,29 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1930
+#: puzzles.but:1962
 msgid ""
 "Thus, the grid is solved when all non-black squares have yellow highlights "
 "and there are no red lights."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1934
+#: puzzles.but:1966
 msgid "\\I{parameters, for Light Up}Light Up parameters"
 msgstr ""
 
 #. type: e{#1}
-#: puzzles.but:1943
+#: puzzles.but:1975
 msgid "%age of black squares"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1945
+#: puzzles.but:1977
 msgid "Rough percentage of black squares in the grid."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1953
+#: puzzles.but:1985
 msgid ""
 "This is a hint rather than an instruction. If the grid generator is unable "
 "to generate a puzzle to this precise specification, it will increase the "
@@ -3616,31 +3681,31 @@ msgid ""
 msgstr ""
 
 #. type: e{#1}
-#: puzzles.but:1955
+#: puzzles.but:1987
 msgid "Symmetry"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1959
+#: puzzles.but:1991
 msgid ""
 "Allows you to specify the required symmetry of the black squares in the "
 "grid. (This does not affect the difficulty of the puzzles noticeably.)"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1965
+#: puzzles.but:1997
 msgid ""
 "\\q{Easy} means that the puzzles should be soluble without backtracking or "
 "guessing, \\q{Hard} means that some guesses will probably be necessary."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1967
+#: puzzles.but:1999
 msgid "\\I{preferences, for Light Up}Light Up user preferences"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1971
+#: puzzles.but:2003
 msgid ""
 "On platforms that support user preferences, the \\q{Preferences} option on "
 "the \\q{Game} menu will let you configure whether \\q{this is not a light} "
@@ -3648,17 +3713,17 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1974
+#: puzzles.but:2006
 msgid "\\i{Map}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1976
+#: puzzles.but:2008
 msgid "\\cfg{winhelp-topic}{games.map}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1982
+#: puzzles.but:2014
 msgid ""
 "You are given a map consisting of a number of regions. Your task is to "
 "colour each region with one of four colours, in such a way that no two "
@@ -3668,7 +3733,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1986
+#: puzzles.but:2018
 msgid ""
 "Only regions which share a length of border are required to be different "
 "colours. Two regions which meet at only one \\e{point} (i.e. are diagonally "
@@ -3676,7 +3741,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1993
+#: puzzles.but:2025
 msgid ""
 "I believe this puzzle is original; I've never seen an implementation of it "
 "anywhere else. The concept of a \\i{four-colouring} puzzle was suggested by "
@@ -3687,44 +3752,44 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:1995
+#: puzzles.but:2027
 msgid "\\i{Map controls}"
 msgstr ""
 
 #. type: IM{#1}
-#: puzzles.but:1996
+#: puzzles.but:2028
 msgid "Map controls"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:1996
+#: puzzles.but:2028
 #, no-wrap
 msgid "controls, for Map"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2003
+#: puzzles.but:2035
 msgid ""
 "To colour a region, click the left mouse button on an existing region of the "
 "desired colour and drag that colour into the new region."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2006
+#: puzzles.but:2038
 msgid ""
 "(The program will always ensure the starting puzzle has at least one region "
 "of each colour, so that this is always possible!)"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2009
+#: puzzles.but:2041
 msgid ""
 "If you need to clear a region, you can drag from an empty region, or from "
 "the puzzle boundary if there are no empty regions left."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2015
+#: puzzles.but:2047
 msgid ""
 "Dragging a colour using the \\e{right} mouse button will stipple the region "
 "in that colour, which you can use as a note to yourself that you think the "
@@ -3733,7 +3798,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2027
+#: puzzles.but:2059
 msgid ""
 "You can also use the cursor keys to move around the map: the colour of the "
 "cursor indicates the position of the colour you would drag (which is not "
@@ -3748,7 +3813,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2034
+#: puzzles.but:2066
 msgid ""
 "If you press L during play, the game will toggle display of a number in each "
 "region of the map. This is useful if you want to discuss a particular puzzle "
@@ -3758,22 +3823,22 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2038
+#: puzzles.but:2070
 msgid "\\I{parameters, for Map}Map parameters"
 msgstr ""
 
 #. type: e{#1}
-#: puzzles.but:2047
+#: puzzles.but:2079
 msgid "Regions"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2049
+#: puzzles.but:2081
 msgid "Number of regions in the generated map."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2057
+#: puzzles.but:2089
 msgid ""
 "In \\q{Easy} mode, there should always be at least one region whose colour "
 "can be determined trivially. In \\q{Normal} and \\q{Hard} modes, you will "
@@ -3782,7 +3847,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2066
+#: puzzles.but:2098
 msgid ""
 "In \\q{Unreasonable} mode, the program will feel free to generate puzzles "
 "which are as hard as it can possibly make them: the only constraint is that "
@@ -3791,12 +3856,12 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2068
+#: puzzles.but:2100
 msgid "\\I{preferences, for Map}Map user preferences"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2072
+#: puzzles.but:2104
 msgid ""
 "On platforms that support user preferences, the \\q{Preferences} option on "
 "the \\q{Game} menu will let you configure the style of the victory flash and "
@@ -3804,17 +3869,17 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2075
+#: puzzles.but:2107
 msgid "\\i{Loopy}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2077
+#: puzzles.but:2109
 msgid "\\cfg{winhelp-topic}{games.loopy}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2082
+#: puzzles.but:2114
 msgid ""
 "You are given a grid of dots, marked with yellow lines to indicate which "
 "dots you are allowed to connect directly together. Your aim is to use some "
@@ -3823,7 +3888,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2087
+#: puzzles.but:2119
 msgid ""
 "Some of the spaces between the lines contain numbers. These numbers indicate "
 "how many of the lines around that space form part of the loop. The loop you "
@@ -3832,19 +3897,19 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2091
+#: puzzles.but:2123
 msgid ""
 "In the default mode, the dots are arranged in a grid of squares; however, "
 "you can also play on triangular or hexagonal grids, or even more exotic ones."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2094
+#: puzzles.but:2126
 msgid "Credit for the basic puzzle idea goes to \\i{Nikoli} \\k{nikoli-loopy}."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2098
+#: puzzles.but:2130
 msgid ""
 "Loopy was originally contributed to this collection by Mike Pinna, and "
 "subsequently enhanced to handle various types of non-square grid by Lambros "
@@ -3852,30 +3917,30 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2101
+#: puzzles.but:2133
 msgid ""
-"\\W{https://www.nikoli.co.jp/en/puzzles/slitherlink/}\\cw{https://www.nikoli."
-"co.jp/en/puzzles/slitherlink/}"
+"\\W{https://www.nikoli.co.jp/en/puzzles/slitherlink/}\\cw{https://"
+"www.nikoli.co.jp/en/puzzles/slitherlink/}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2103
+#: puzzles.but:2135
 msgid "\\i{Loopy controls}"
 msgstr ""
 
 #. type: IM{#1}
-#: puzzles.but:2104
+#: puzzles.but:2136
 msgid "Loopy controls"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:2104
+#: puzzles.but:2136
 #, no-wrap
 msgid "controls, for Loopy"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2111
+#: puzzles.but:2143
 msgid ""
 "Click the left mouse button on a yellow line to turn it black, indicating "
 "that you think it is part of the loop. Click again to turn the line yellow "
@@ -3883,7 +3948,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2116
+#: puzzles.but:2148
 msgid ""
 "If you are sure that a particular line segment is \\e{not} part of the loop, "
 "you can click the right mouse button to remove it completely. Again, "
@@ -3891,25 +3956,12 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2120
+#: puzzles.but:2152
 msgid "\\I{parameters, for Loopy}Loopy parameters"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2130
-msgid ""
-"Size of grid, measured in number of regions across and down. For square "
-"grids, it's clear how this is counted; for other types of grid you may have "
-"to think a bit to see how the dimensions are measured."
-msgstr ""
-
-#. type: e{#1}
-#: puzzles.but:2132
-msgid "Grid type"
-msgstr ""
-
-#. type: Plain text
-#: puzzles.but:2140
+#: puzzles.but:2172
 msgid ""
 "Allows you to choose between a selection of types of tiling.  Some have all "
 "the faces the same but may have multiple different types of vertex (e.g. the "
@@ -3921,7 +3973,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2146
+#: puzzles.but:2178
 msgid ""
 "Controls the difficulty of the generated puzzle.  \\#{FIXME: what "
 "distinguishes Easy, Medium, and Hard? In particular, when are backtracking/"
@@ -3929,19 +3981,19 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2148
+#: puzzles.but:2180
 msgid "\\I{preferences, for Loopy}Loopy user preferences"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2151
+#: puzzles.but:2183
 msgid ""
 "On platforms that support user preferences, the \\q{Preferences} option on "
 "the \\q{Game} menu will let you configure the following things:"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2157
+#: puzzles.but:2189
 msgid ""
 "\\q{Draw excluded grid lines faintly}. This is on by default: when a line of "
 "the grid has been explicitly excluded from the solution by right-clicking "
@@ -3950,7 +4002,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2166
+#: puzzles.but:2198
 msgid ""
 "\\q{Auto-follow unique paths of edges}. This is off by default. When it's "
 "on, clicking to change the status of a single grid line will potentially "
@@ -3962,7 +4014,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2171
+#: puzzles.but:2203
 msgid ""
 "In the mode \\q{Based on grid only}, the effects of a click will only "
 "propagate across vertices that have degree 2 in the underlying grid.  For "
@@ -3971,7 +4023,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2175
+#: puzzles.but:2207
 msgid ""
 "In the mode \\q{Based on grid and game state}, the propagation will also "
 "take account of edges you've already excluded from the solution, so that it "
@@ -3979,24 +4031,24 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2177
+#: puzzles.but:2209
 msgid "\\i{Inertia}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2179
+#: puzzles.but:2211
 msgid "\\cfg{winhelp-topic}{games.inertia}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2182
+#: puzzles.but:2214
 msgid ""
 "You are a small green ball sitting in a grid full of obstacles. Your aim is "
 "to collect all the gems without running into any mines."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2191
+#: puzzles.but:2223
 msgid ""
 "You can move the ball in any orthogonal \\e{or diagonal} direction.  Once "
 "the ball starts moving, it will continue until something stops it. A wall "
@@ -4008,7 +4060,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2195
+#: puzzles.but:2227
 msgid ""
 "Running into a mine is fatal. Even if you picked up the last gem in the same "
 "move which then hit a mine, the game will count you as dead rather than "
@@ -4016,7 +4068,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2199
+#: puzzles.but:2231
 msgid ""
 "This game was originally implemented for Windows by Ben Olmstead \\k{bem}, "
 "who was kind enough to release his source code on request so that it could "
@@ -4024,40 +4076,40 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2201
+#: puzzles.but:2233
 msgid "\\W{http://xn13.com/}\\cw{http://xn13.com/}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2203
+#: puzzles.but:2235
 msgid "\\i{Inertia controls}"
 msgstr ""
 
 #. type: IM{#1}
-#: puzzles.but:2204 puzzles.but:2205 puzzles.but:2206
+#: puzzles.but:2236 puzzles.but:2237 puzzles.but:2238
 msgid "Inertia controls"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:2204
+#: puzzles.but:2236
 #, no-wrap
 msgid "controls, for Inertia"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:2205
+#: puzzles.but:2237
 #, no-wrap
 msgid "keys, for Inertia"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:2206
+#: puzzles.but:2238
 #, no-wrap
 msgid "shortcuts (keyboard), for Inertia"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2214
+#: puzzles.but:2246
 msgid ""
 "You can move the ball in any of the eight directions using the numeric "
 "keypad. Alternatively, if you click the left mouse button on the grid, the "
@@ -4065,7 +4117,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2224
+#: puzzles.but:2256
 msgid ""
 "If you use the \\q{Solve} function on this game, the program will compute a "
 "path through the grid which collects all the remaining gems and returns to "
@@ -4078,7 +4130,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2229
+#: puzzles.but:2261
 msgid ""
 "All the actions described in \\k{common-actions} are also available.  In "
 "particular, if you do run into a mine and die, you can use the Undo function "
@@ -4087,22 +4139,22 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2231
+#: puzzles.but:2263
 msgid "\\I{parameters, for Inertia}Inertia parameters"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2241
+#: puzzles.but:2273
 msgid "\\i{Tents}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2243
+#: puzzles.but:2275
 msgid "\\cfg{winhelp-topic}{games.tents}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2247
+#: puzzles.but:2279
 msgid ""
 "You have a grid of squares, some of which contain trees. Your aim is to "
 "place tents in some of the remaining squares, in such a way that the "
@@ -4110,12 +4162,12 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2249
+#: puzzles.but:2281
 msgid "There are exactly as many tents as trees."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2254
+#: puzzles.but:2286
 msgid ""
 "The tents and trees can be matched up in such a way that each tent is "
 "directly adjacent (horizontally or vertically, but not diagonally) to its "
@@ -4123,42 +4175,42 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2257
+#: puzzles.but:2289
 msgid "No two tents are adjacent horizontally, vertically \\e{or diagonally}."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2260
+#: puzzles.but:2292
 msgid ""
 "The number of tents in each row, and in each column, matches the numbers "
 "given round the sides of the grid."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2264
+#: puzzles.but:2296
 msgid ""
 "This puzzle can be found in several places on the Internet, and was brought "
 "to my attention by e-mail. I don't know who I should credit for inventing it."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2266
+#: puzzles.but:2298
 msgid "\\i{Tents controls}"
 msgstr ""
 
 #. type: IM{#1}
-#: puzzles.but:2267
+#: puzzles.but:2299
 msgid "Tents controls"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:2267
+#: puzzles.but:2299
 #, no-wrap
 msgid "controls, for Tents"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2275
+#: puzzles.but:2307
 msgid ""
 "Left-clicking in a blank square will place a tent in it.  Right-clicking in "
 "a blank square will colour it green, indicating that you are sure it "
@@ -4167,7 +4219,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2280
+#: puzzles.but:2312
 msgid ""
 "If you \\e{drag} with the right button along a row or column, every blank "
 "square in the region you cover will be turned green, and no other squares "
@@ -4176,7 +4228,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2287
+#: puzzles.but:2319
 msgid ""
 "You can also use the cursor keys to move around the grid. Pressing the "
 "return key over an empty square will place a tent, and pressing the space "
@@ -4187,12 +4239,12 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2291
+#: puzzles.but:2323
 msgid "\\I{parameters, for Tents}Tents parameters"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2304
+#: puzzles.but:2336
 msgid ""
 "Controls the difficulty of the generated puzzle. More difficult puzzles "
 "require more complex deductions, but at present none of the available "
@@ -4200,17 +4252,17 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2307
+#: puzzles.but:2339
 msgid "\\i{Bridges}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2309
+#: puzzles.but:2341
 msgid "\\cfg{winhelp-topic}{games.bridges}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2313
+#: puzzles.but:2345
 msgid ""
 "You have a set of islands distributed across the playing area. Each island "
 "contains a number. Your aim is to connect the islands together with bridges, "
@@ -4218,36 +4270,36 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2315
+#: puzzles.but:2347
 msgid "Bridges run horizontally or vertically."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2318
+#: puzzles.but:2350
 msgid ""
 "The number of bridges terminating at any island is equal to the number "
 "written in that island."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2321
+#: puzzles.but:2353
 msgid ""
 "Two bridges may run in parallel between the same two islands, but no more "
 "than two may do so."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2323
+#: puzzles.but:2355
 msgid "No bridge crosses another bridge."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2325
+#: puzzles.but:2357
 msgid "All the islands are connected together."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2331
+#: puzzles.but:2363
 msgid ""
 "There are some configurable alternative modes, which involve changing the "
 "parallel-bridge limit to something other than 2, and introducing the "
@@ -4256,40 +4308,40 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2333
+#: puzzles.but:2365
 msgid "Credit for this puzzle goes to \\i{Nikoli} \\k{nikoli-bridges}."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2335
+#: puzzles.but:2367
 msgid "Bridges was contributed to this collection by James Harvey."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2338
+#: puzzles.but:2370
 msgid ""
-"\\W{https://www.nikoli.co.jp/en/puzzles/Hashiwokakero/}\\cw{https://www."
-"nikoli.co.jp/en/puzzles/Hashiwokakero/}"
+"\\W{https://www.nikoli.co.jp/en/puzzles/Hashiwokakero/}\\cw{https://"
+"www.nikoli.co.jp/en/puzzles/Hashiwokakero/}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2340
+#: puzzles.but:2372
 msgid "\\i{Bridges controls}"
 msgstr ""
 
 #. type: IM{#1}
-#: puzzles.but:2341
+#: puzzles.but:2373
 msgid "Bridges controls"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:2341
+#: puzzles.but:2373
 #, no-wrap
 msgid "controls, for Bridges"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2351
+#: puzzles.but:2383
 msgid ""
 "To place a bridge between two islands, click the mouse down on one island "
 "and drag it towards the other. You do not need to drag all the way to the "
@@ -4300,7 +4352,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2356
+#: puzzles.but:2388
 msgid ""
 "Doing this again when a bridge is already present will add another parallel "
 "bridge. If there are already as many bridges between the two islands as "
@@ -4309,7 +4361,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2360
+#: puzzles.but:2392
 msgid ""
 "If you want to remind yourself that two islands definitely \\e{do not} have "
 "a bridge between them, you can right-drag between them in the same way to "
@@ -4317,7 +4369,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2368
+#: puzzles.but:2400
 msgid ""
 "If you think you have finished with an island (i.e. you have placed all its "
 "bridges and are confident that they are in the right places), you can mark "
@@ -4328,7 +4380,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2376
+#: puzzles.but:2408
 msgid ""
 "You can also use the cursor keys to move around the grid: if possible the "
 "cursor will always move orthogonally, otherwise it will move towards the "
@@ -4339,38 +4391,38 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2379
+#: puzzles.but:2411
 msgid ""
 "You can mark an island as finished by pressing the space bar or by pressing "
 "the return key twice."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2383
+#: puzzles.but:2415
 msgid ""
 "By pressing a number key, you can jump to the nearest island with that "
 "number.  Letters \\q{a}, ..., \\q{f} count as 10, ..., 15 and \\q{0} as 16."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2386
+#: puzzles.but:2418
 msgid ""
 "The \\q{G} key will draw a grey line between each pair of islands that could "
 "be connected with a bridge or non-bridge but are currently not."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2388
+#: puzzles.but:2420
 msgid "Violations of the puzzle rules will be marked in red:"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2390
+#: puzzles.but:2422
 msgid "An island with too many bridges will be highlighted in red."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2396
+#: puzzles.but:2428
 msgid ""
 "An island with too few bridges will be highlighted in red if it is "
 "definitely an error (as opposed to merely not being finished yet): if adding "
@@ -4379,7 +4431,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2403
+#: puzzles.but:2435
 msgid ""
 "A group of islands and bridges may be highlighted in red if it is a closed "
 "subset of the puzzle with no way to connect it to the rest of the islands. "
@@ -4389,29 +4441,29 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2407
+#: puzzles.but:2439
 msgid ""
 "If you have selected the (non-default) option to disallow loops in the "
 "solution, a group of bridges which forms a loop will be highlighted."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2411
+#: puzzles.but:2443
 msgid "\\I{parameters, for Bridges}Bridges parameters"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2422
+#: puzzles.but:2454
 msgid "Difficulty level of puzzle."
 msgstr ""
 
 #. type: e{#1}
-#: puzzles.but:2424
+#: puzzles.but:2456
 msgid "Allow loops"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2428
+#: puzzles.but:2460
 msgid ""
 "This is set by default. If cleared, puzzles will be generated in such a way "
 "that they are always soluble without creating a loop, and solutions which do "
@@ -4419,24 +4471,24 @@ msgid ""
 msgstr ""
 
 #. type: e{#1}
-#: puzzles.but:2430
+#: puzzles.but:2462
 msgid "Max. bridges per direction"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2434
+#: puzzles.but:2466
 msgid ""
 "Maximum number of bridges in any particular direction. The default is 2, but "
 "you can change it to 1, 3 or 4. In general, fewer is easier."
 msgstr ""
 
 #. type: e{#1}
-#: puzzles.but:2436
+#: puzzles.but:2468
 msgid "%age of island squares"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2440
+#: puzzles.but:2472
 msgid ""
 "Gives a rough percentage of islands the generator will try and lay before "
 "finishing the puzzle. Certain layouts will not manage to lay enough islands; "
@@ -4444,12 +4496,12 @@ msgid ""
 msgstr ""
 
 #. type: e{#1}
-#: puzzles.but:2442
+#: puzzles.but:2474
 msgid "Expansion factor (%age)"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2449
+#: puzzles.but:2481
 msgid ""
 "The grid generator works by picking an existing island at random (after "
 "first creating an initial island somewhere). It then decides on a direction "
@@ -4459,19 +4511,19 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2457
+#: puzzles.but:2489
 msgid ""
 "High expansion factors usually mean easier puzzles with fewer possible "
 "islands; low expansion factors can create lots of tightly-packed islands."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2459
+#: puzzles.but:2491
 msgid "\\I{preferences, for Bridges}Bridges user preferences"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2464
+#: puzzles.but:2496
 msgid ""
 "On platforms that support user preferences, the \\q{Preferences} option on "
 "the \\q{Game} menu will let you configure whether possible bridge locations "
@@ -4479,17 +4531,17 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2467
+#: puzzles.but:2499
 msgid "\\i{Unequal}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2469
+#: puzzles.but:2501
 msgid "\\cfg{winhelp-topic}{games.unequal}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2473
+#: puzzles.but:2505
 msgid ""
 "You have a square grid; each square may contain a digit from 1 to the size "
 "of the grid, and some squares have clue signs between them. Your aim is to "
@@ -4497,27 +4549,27 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2475 puzzles.but:2708
+#: puzzles.but:2507 puzzles.but:2740
 msgid "Each row contains only one occurrence of each digit"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2477 puzzles.but:2710
+#: puzzles.but:2509 puzzles.but:2742
 msgid "Each column contains only one occurrence of each digit"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2479
+#: puzzles.but:2511
 msgid "All the clue signs are satisfied."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2481
+#: puzzles.but:2513
 msgid "There are two modes for this game, \\q{Unequal} and \\q{Adjacent}."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2485
+#: puzzles.but:2517
 msgid ""
 "In \\q{Unequal} mode, the clue signs are greater-than symbols indicating one "
 "square's value is greater than its neighbour's. In this mode not all clues "
@@ -4525,7 +4577,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2491
+#: puzzles.but:2523
 msgid ""
 "In \\q{Adjacent} mode, the clue signs are bars indicating one square's value "
 "is numerically adjacent (i.e. one higher or one lower)  than its neighbour. "
@@ -4534,7 +4586,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2495
+#: puzzles.but:2527
 msgid ""
 "In \\q{Trivial} difficulty level (available via the \\q{Custom} game type "
 "selector), there are no greater-than signs in \\q{Unequal} mode; the puzzle "
@@ -4542,40 +4594,40 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2498
+#: puzzles.but:2530
 msgid ""
 "At the time of writing, the \\q{Unequal} mode of this puzzle is appearing in "
 "the Guardian weekly under the name \\q{\\i{Futoshiki}}."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2500
+#: puzzles.but:2532
 msgid "Unequal was contributed to this collection by James Harvey."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2502
+#: puzzles.but:2534
 msgid "\\i{Unequal controls}"
 msgstr ""
 
 #. type: IM{#1}
-#: puzzles.but:2503
+#: puzzles.but:2535
 msgid "Unequal controls"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:2503
+#: puzzles.but:2535
 #, no-wrap
 msgid "controls, for Unequal"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2508
+#: puzzles.but:2540
 msgid "Unequal shares much of its control system with Solo."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2513
+#: puzzles.but:2545
 msgid ""
 "To play Unequal, simply click the mouse in any empty square and then type a "
 "digit or letter on the keyboard to fill that square. If you make a mistake, "
@@ -4584,7 +4636,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2536
+#: puzzles.but:2568
 msgid ""
 "As for Solo, the cursor keys can be used in conjunction with the digit keys "
 "to set numbers or pencil marks. You can also use the \\q{M} key to auto-fill "
@@ -4593,7 +4645,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2547
+#: puzzles.but:2579
 msgid ""
 "Left-clicking a clue will mark it as done (grey it out), or unmark it if it "
 "is already marked.  Holding Control or Shift and pressing an arrow key "
@@ -4601,32 +4653,32 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2551
+#: puzzles.but:2583
 msgid "\\I{parameters, for Unequal}Unequal parameters"
 msgstr ""
 
 #. type: e{#1}
-#: puzzles.but:2556
+#: puzzles.but:2588
 msgid "Mode"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2558
+#: puzzles.but:2590
 msgid "Mode of the puzzle (\\q{Unequal} or \\q{Adjacent})"
 msgstr ""
 
 #. type: e{#1}
-#: puzzles.but:2560
+#: puzzles.but:2592
 msgid "Size (s*s)"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2562
+#: puzzles.but:2594
 msgid "Size of grid."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2571
+#: puzzles.but:2603
 msgid ""
 "Controls the difficulty of the generated puzzle. At Trivial level, there are "
 "no greater-than signs; the puzzle is to solve the Latin square only. At "
@@ -4637,17 +4689,17 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2575
+#: puzzles.but:2607
 msgid "\\i{Galaxies}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2577
+#: puzzles.but:2609
 msgid "\\cfg{winhelp-topic}{games.galaxies}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2583
+#: puzzles.but:2615
 msgid ""
 "You have a rectangular grid containing a number of dots. Your aim is to "
 "partition the rectangle into connected regions of squares, in such a way "
@@ -4656,7 +4708,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2588
+#: puzzles.but:2620
 msgid ""
 "To enter your solution, you draw lines along the grid edges to mark the "
 "boundaries of the regions. The puzzle is complete when the marked lines on "
@@ -4665,7 +4717,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2592
+#: puzzles.but:2624
 msgid ""
 "This puzzle was invented by \\i{Nikoli} \\k{nikoli-galaxies}, under the name "
 "\\q{Tentai Show}; its name is commonly translated into English as \\q{Spiral "
@@ -4673,35 +4725,35 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2594
+#: puzzles.but:2626
 msgid "Galaxies was contributed to this collection by James Harvey."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2596
+#: puzzles.but:2628
 msgid ""
-"\\W{https://www.nikoli.co.jp/en/puzzles/tentai_show/}\\cw{https://www.nikoli."
-"co.jp/en/puzzles/tentai_show/}"
+"\\W{https://www.nikoli.co.jp/en/puzzles/tentai_show/}\\cw{https://"
+"www.nikoli.co.jp/en/puzzles/tentai_show/}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2598
+#: puzzles.but:2630
 msgid "\\i{Galaxies controls}"
 msgstr ""
 
 #. type: IM{#1}
-#: puzzles.but:2599
+#: puzzles.but:2631
 msgid "Galaxies controls"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:2599
+#: puzzles.but:2631
 #, no-wrap
 msgid "controls, for Galaxies"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2609
+#: puzzles.but:2641
 msgid ""
 "Left-click on any grid line to draw an edge if there isn't one already, or "
 "to remove one if there is. When you create a valid region (one which is "
@@ -4712,7 +4764,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2621
+#: puzzles.but:2653
 msgid ""
 "During solving, you might know that a particular grid square belongs to a "
 "specific dot, but not be sure of where the edges go and which other squares "
@@ -4727,7 +4779,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2628
+#: puzzles.but:2660
 msgid ""
 "You can also use the cursor keys to move around the grid squares and lines.  "
 "Pressing the return key when over a grid line will draw or clear its edge, "
@@ -4738,12 +4790,12 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2632
+#: puzzles.but:2664
 msgid "\\I{parameters, for Galaxies}Galaxies parameters"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2645
+#: puzzles.but:2677
 msgid ""
 "Controls the difficulty of the generated puzzle. More difficult puzzles "
 "require more complex deductions, and the \\q{Unreasonable} difficulty level "
@@ -4751,17 +4803,17 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2649
+#: puzzles.but:2681
 msgid "\\i{Filling}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2651
+#: puzzles.but:2683
 msgid "\\cfg{winhelp-topic}{games.filling}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2656
+#: puzzles.but:2688
 msgid ""
 "You have a grid of squares, some of which contain digits, and the rest of "
 "which are empty. Your job is to fill in digits in the empty squares, in such "
@@ -4770,14 +4822,14 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2659
+#: puzzles.but:2691
 msgid ""
 "(\\q{Connected region}, for the purposes of this game, does not count "
 "diagonally separated squares as adjacent.)"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2664
+#: puzzles.but:2696
 msgid ""
 "For example, it follows that no square can contain a zero, and that two "
 "adjacent squares can not both contain a one.  No region has an area greater "
@@ -4785,29 +4837,29 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2666
+#: puzzles.but:2698
 msgid "Credit for this puzzle goes to \\i{Nikoli} \\k{nikoli-fillomino}."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2668
+#: puzzles.but:2700
 msgid "Filling was contributed to this collection by Jonas K\\u00F6{oe}lker."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2671
+#: puzzles.but:2703
 msgid ""
-"\\W{https://www.nikoli.co.jp/en/puzzles/fillomino/}\\cw{https://www.nikoli."
-"co.jp/en/puzzles/fillomino/}"
+"\\W{https://www.nikoli.co.jp/en/puzzles/fillomino/}\\cw{https://"
+"www.nikoli.co.jp/en/puzzles/fillomino/}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2673
+#: puzzles.but:2705
 msgid "\\I{controls, for Filling}Filling controls"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2682
+#: puzzles.but:2714
 msgid ""
 "To play Filling, simply click the mouse in any empty square and then type a "
 "digit on the keyboard to fill that square. By dragging the mouse, you can "
@@ -4817,41 +4869,41 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2689
+#: puzzles.but:2721
 msgid ""
 "You can also move around the grid with the cursor keys; typing a digit will "
 "fill the square containing the cursor with that number; typing 0 will clear "
 "it.  You can also select multiple squares for numbering or clearing with the "
 "return and arrow keys, before typing a digit to fill or clear the "
 "highlighted squares (as above).  The space bar adds and removes single "
-"squares to and from the selection.  Backspace and escape remove all squares "
-"from the selection."
+"squares to and from the selection.  Escape removes all squares from the "
+"selection."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2693
+#: puzzles.but:2725
 msgid "\\I{parameters, for Filling}Filling parameters"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2696
+#: puzzles.but:2728
 msgid ""
 "Filling allows you to configure the number of rows and columns of the grid, "
 "through the \\q{Type} menu."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2699
+#: puzzles.but:2731
 msgid "\\i{Keen}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2701
+#: puzzles.but:2733
 msgid "\\cfg{winhelp-topic}{games.keen}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2706
+#: puzzles.but:2738
 msgid ""
 "You have a square grid; each square may contain a digit from 1 to the size "
 "of the grid. The grid is divided into blocks of varying shape and size, with "
@@ -4860,14 +4912,14 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2714
+#: puzzles.but:2746
 msgid ""
 "The digits in each block can be combined to form the number stated in the "
 "clue, using the arithmetic operation given in the clue. That is:"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2741
+#: puzzles.but:2773
 msgid ""
 "An addition clue means that the sum of the digits in the block must be the "
 "given number. For example, \\q{15+} means the contents of the block adds up "
@@ -4875,14 +4927,14 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2741
+#: puzzles.but:2773
 msgid ""
 "A multiplication clue (e.g. \\q{60\\times}), similarly, means that the "
 "product of the digits in the block must be the given number."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2741
+#: puzzles.but:2773
 msgid ""
 "A subtraction clue will always be written in a block of size two, and it "
 "means that one of the digits in the block is greater than the other by the "
@@ -4892,7 +4944,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2741
+#: puzzles.but:2773
 msgid ""
 "A division clue (e.g. \\q{3\\divide}), similarly, is always in a block of "
 "size two and means that one digit divided by the other is equal to the given "
@@ -4900,7 +4952,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2741
+#: puzzles.but:2773
 msgid ""
 "Note that a block may contain the same digit more than once (provided the "
 "identical ones are not in the same row and column).  This rule is precisely "
@@ -4908,33 +4960,33 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2743
+#: puzzles.but:2775
 msgid "This puzzle appears in the Times under the name \\q{\\i{KenKen}}."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2746
+#: puzzles.but:2778
 msgid "\\i{Keen controls}"
 msgstr ""
 
 #. type: IM{#1}
-#: puzzles.but:2747
+#: puzzles.but:2779
 msgid "Keen controls"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:2747
+#: puzzles.but:2779
 #, no-wrap
 msgid "controls, for Keen"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2752
+#: puzzles.but:2784
 msgid "Keen shares much of its control system with Solo (and Unequal)."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2757
+#: puzzles.but:2789
 msgid ""
 "To play Keen, simply click the mouse in any empty square and then type a "
 "digit on the keyboard to fill that square. If you make a mistake, click the "
@@ -4943,7 +4995,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2781 puzzles.but:2877
+#: puzzles.but:2813 puzzles.but:2909
 msgid ""
 "As for Solo, the cursor keys can be used in conjunction with the digit keys "
 "to set numbers or pencil marks. Use the cursor keys to move a highlight "
@@ -4953,24 +5005,24 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2784 puzzles.but:2880
+#: puzzles.but:2816 puzzles.but:2912
 msgid ""
 "Pressing M will fill in a full set of pencil marks in every square that does "
 "not have a main digit in it."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2788
+#: puzzles.but:2820
 msgid "\\I{parameters, for Keen}Keen parameters"
 msgstr ""
 
 #. type: e{#1}
-#: puzzles.but:2793 puzzles.but:2893
+#: puzzles.but:2825 puzzles.but:2925
 msgid "Grid size"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2797 puzzles.but:2897
+#: puzzles.but:2829 puzzles.but:2929
 msgid ""
 "Specifies the size of the grid. Lower limit is 3; upper limit is 9 (because "
 "the user interface would become more difficult with \\q{digits} bigger than "
@@ -4978,7 +5030,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2804 puzzles.but:2904
+#: puzzles.but:2836 puzzles.but:2936
 msgid ""
 "Controls the difficulty of the generated puzzle. At Unreasonable level, some "
 "backtracking will be required, but the solution should still be unique. The "
@@ -4987,29 +5039,29 @@ msgid ""
 msgstr ""
 
 #. type: e{#1}
-#: puzzles.but:2806
+#: puzzles.but:2838
 msgid "Multiplication only"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2809
+#: puzzles.but:2841
 msgid ""
 "If this is enabled, all boxes will be multiplication boxes.  With this rule, "
 "the puzzle is known as \\q{Inshi No Heya}."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2811
+#: puzzles.but:2843
 msgid "\\i{Towers}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2813
+#: puzzles.but:2845
 msgid "\\cfg{winhelp-topic}{games.towers}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2817
+#: puzzles.but:2849
 msgid ""
 "You have a square grid. On each square of the grid you can build a tower, "
 "with its height ranging from 1 to the size of the grid.  Around the edge of "
@@ -5017,22 +5069,22 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2819
+#: puzzles.but:2851
 msgid "Your task is to build a tower on every square, in such a way that:"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2821
+#: puzzles.but:2853
 msgid "Each row contains every possible height of tower once"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2823
+#: puzzles.but:2855
 msgid "Each column contains every possible height of tower once"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2831
+#: puzzles.but:2863
 msgid ""
 "Each numeric clue describes the number of towers that can be seen if you "
 "look into the square from that direction, assuming that shorter towers are "
@@ -5044,42 +5096,42 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2835
+#: puzzles.but:2867
 msgid ""
 "In harder or larger puzzles, some towers will be specified for you as well "
 "as the clues round the edge, and some edge clues may be missing."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2838
+#: puzzles.but:2870
 msgid ""
 "This puzzle appears on the web under various names, particularly "
 "\\q{\\i{Skyscrapers}}, but I don't know who first invented it."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2841
+#: puzzles.but:2873
 msgid "\\i{Towers controls}"
 msgstr ""
 
 #. type: IM{#1}
-#: puzzles.but:2842
+#: puzzles.but:2874
 msgid "Towers controls"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:2842
+#: puzzles.but:2874
 #, no-wrap
 msgid "controls, for Towers"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2847
+#: puzzles.but:2879
 msgid "Towers shares much of its control system with Solo, Unequal and Keen."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2853
+#: puzzles.but:2885
 msgid ""
 "To play Towers, simply click the mouse in any empty square and then type a "
 "digit on the keyboard to fill that square with a tower of the given height. "
@@ -5088,7 +5140,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2858
+#: puzzles.but:2890
 msgid ""
 "If you \\e{right}-click in a square and then type a number, that number will "
 "be entered in the square as a \\q{pencil mark}. You can have pencil marks "
@@ -5097,7 +5149,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2884
+#: puzzles.but:2916
 msgid ""
 "Left-clicking a clue will mark it as done (grey it out), or unmark it if it "
 "is already marked.  Holding Control or Shift and pressing an arrow key "
@@ -5105,17 +5157,17 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2888
+#: puzzles.but:2920
 msgid "\\I{parameters, for Towers}Towers parameters"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2906
+#: puzzles.but:2938
 msgid "\\I{preferences, for Towers}Towers user preferences"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2912
+#: puzzles.but:2944
 msgid ""
 "On platforms that support user preferences, the \\q{Preferences} option on "
 "the \\q{Game} menu will let you configure the style of the game display. If "
@@ -5125,17 +5177,17 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2915
+#: puzzles.but:2947
 msgid "\\i{Singles}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2917
+#: puzzles.but:2949
 msgid "\\cfg{winhelp-topic}{games.singles}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2921
+#: puzzles.but:2953
 msgid ""
 "You have a grid of white squares, all of which contain numbers. Your task is "
 "to colour some of the squares black (removing the number) so as to satisfy "
@@ -5143,61 +5195,61 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2923
+#: puzzles.but:2955
 msgid "No number occurs more than once in any row or column."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2926
+#: puzzles.but:2958
 msgid ""
 "No black square is horizontally or vertically adjacent to any other black "
 "square."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2929
+#: puzzles.but:2961
 msgid ""
 "The remaining white squares must all form one contiguous region (connected "
 "by edges, not just touching at corners)."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2932
+#: puzzles.but:2964
 msgid ""
 "Credit for this puzzle goes to \\i{Nikoli} \\k{nikoli-hitori} who call it "
 "\\i{Hitori}."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2934
+#: puzzles.but:2966
 msgid "Singles was contributed to this collection by James Harvey."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2937
+#: puzzles.but:2969
 msgid ""
-"\\W{https://www.nikoli.co.jp/en/puzzles/hitori/}\\cw{https://www.nikoli.co."
-"jp/en/puzzles/hitori/}"
+"\\W{https://www.nikoli.co.jp/en/puzzles/hitori/}\\cw{https://"
+"www.nikoli.co.jp/en/puzzles/hitori/}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2939
+#: puzzles.but:2971
 msgid "\\i{Singles controls}"
 msgstr ""
 
 #. type: IM{#1}
-#: puzzles.but:2940
+#: puzzles.but:2972
 msgid "Singles controls"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:2940
+#: puzzles.but:2972
 #, no-wrap
 msgid "controls, for Singles"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2949
+#: puzzles.but:2981
 msgid ""
 "Left-clicking on an empty square will colour it black; left-clicking again "
 "will restore the number. Right-clicking will add a circle (useful for "
@@ -5207,7 +5259,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2953
+#: puzzles.but:2985
 msgid ""
 "You can also use the cursor keys to move around the grid. Pressing the "
 "return or space keys will turn a square black or add a circle respectively, "
@@ -5215,22 +5267,22 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2957
+#: puzzles.but:2989
 msgid "\\I{parameters, for Singles}Singles parameters"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2968 puzzles.but:3286 puzzles.but:3402 puzzles.but:3458
+#: puzzles.but:3000 puzzles.but:3318 puzzles.but:3442 puzzles.but:3499
 msgid "Controls the difficulty of the generated puzzle."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2970
+#: puzzles.but:3002
 msgid "\\I{preferences, for Singles}Singles user preferences"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2975
+#: puzzles.but:3007
 msgid ""
 "On platforms that support user preferences, the \\q{Preferences} option on "
 "the \\q{Game} menu will let you configure whether numbers on black squares "
@@ -5239,17 +5291,17 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2977
+#: puzzles.but:3009
 msgid "\\i{Magnets}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2979
+#: puzzles.but:3011
 msgid "\\cfg{winhelp-topic}{games.magnets}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2986
+#: puzzles.but:3018
 msgid ""
 "A rectangular grid has been filled with a mixture of magnets (that is, "
 "dominoes with one positive end and one negative end) and blank dominoes "
@@ -5260,7 +5312,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2991
+#: puzzles.but:3023
 msgid ""
 "Your aim is to correctly place the magnets and blank dominoes such that all "
 "the clues are satisfied, with the additional constraint that no two similar "
@@ -5269,40 +5321,40 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2993
+#: puzzles.but:3025
 msgid "Credit for this puzzle goes to \\i{Janko} \\k{janko-magnets}."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2995
+#: puzzles.but:3027
 msgid "Magnets was contributed to this collection by James Harvey."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:2998
+#: puzzles.but:3030
 msgid ""
 "\\W{http://www.janko.at/Raetsel/Magnete/index.htm}\\cw{http://www.janko.at/"
 "Raetsel/Magnete/index.htm}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3000
+#: puzzles.but:3032
 msgid "\\i{Magnets controls}"
 msgstr ""
 
 #. type: IM{#1}
-#: puzzles.but:3001
+#: puzzles.but:3033
 msgid "Magnets controls"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:3001
+#: puzzles.but:3033
 #, no-wrap
 msgid "controls, for Magnets"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3009
+#: puzzles.but:3041
 msgid ""
 "Left-clicking on an empty square places a magnet at that position with the "
 "positive pole on the square and the negative pole on the other half of the "
@@ -5311,7 +5363,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3014
+#: puzzles.but:3046
 msgid ""
 "Right-clicking on an empty square places a blank domino there.  Right-"
 "clicking again places two question marks on the domino, signifying \\q{this "
@@ -5320,14 +5372,14 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3017 puzzles.but:3387
+#: puzzles.but:3049
 msgid ""
 "Left-clicking a clue will mark it as done (grey it out), or unmark it if it "
 "is already marked."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3023
+#: puzzles.but:3055
 msgid ""
 "You can also use the cursor keys to move a cursor around the grid.  Pressing "
 "the return key will lay a domino with a positive pole at that position; "
@@ -5337,53 +5389,53 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3027
+#: puzzles.but:3059
 msgid "\\I{parameters, for Magnets}Magnets parameters"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3035
+#: puzzles.but:3067
 msgid ""
 "Size of grid in squares. There will be half \\e{Width} \\by \\e{Height} "
 "dominoes in the grid: if this number is odd then one square will be blank."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3041
+#: puzzles.but:3073
 msgid "(Grids with at least one odd dimension tend to be easier to solve.)"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3047
+#: puzzles.but:3079
 msgid ""
 "Controls the difficulty of the generated puzzle. At Tricky level, you are "
 "required to make more deductions about empty dominoes and row/column counts."
 msgstr ""
 
 #. type: e{#1}
-#: puzzles.but:3049
+#: puzzles.but:3081
 msgid "Strip clues"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3052
+#: puzzles.but:3084
 msgid ""
 "If true, some of the clues around the grid are removed at generation time, "
 "making the puzzle more difficult."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3055
+#: puzzles.but:3087
 msgid "\\i{Signpost}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3057
+#: puzzles.but:3089
 msgid "\\cfg{winhelp-topic}{games.signpost}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3067
+#: puzzles.but:3099
 msgid ""
 "You have a grid of squares; each square (except the last one)  contains an "
 "arrow, and some squares also contain numbers. Your job is to connect the "
@@ -5396,38 +5448,38 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3070
+#: puzzles.but:3102
 msgid ""
 "By convention the first and last numbers are shown; one or more interim "
 "numbers may also appear at the beginning."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3073
+#: puzzles.but:3105
 msgid ""
 "Credit for this puzzle goes to \\i{Janko} \\k{janko-arrowpath}, who call it "
 "\\q{Pfeilpfad} (\\q{arrow path})."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3075
+#: puzzles.but:3107
 msgid "Signpost was contributed to this collection by James Harvey."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3078
+#: puzzles.but:3110
 msgid ""
 "\\W{http://janko.at/Raetsel/Pfeilpfad/index.htm}\\cw{http://janko.at/Raetsel/"
 "Pfeilpfad/index.htm}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3080
+#: puzzles.but:3112
 msgid "\\I{controls, for Signpost}Signpost controls"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3087
+#: puzzles.but:3119
 msgid ""
 "To play Signpost, you connect squares together by dragging from one square "
 "to another, indicating that they are adjacent in the sequence. Drag with the "
@@ -5436,7 +5488,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3095
+#: puzzles.but:3127
 msgid ""
 "If you connect together two squares in this way and one of them has a number "
 "in it, the appropriate number will appear in the other square. If you "
@@ -5447,14 +5499,14 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3098
+#: puzzles.but:3130
 msgid ""
 "When you left-click or right-click in a square, the legal squares to connect "
 "it to will be shown."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3104
+#: puzzles.but:3136
 msgid ""
 "The arrow in each square starts off black, and goes grey once you connect "
 "the square to its successor. Also, each square which needs a predecessor has "
@@ -5464,7 +5516,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3108
+#: puzzles.but:3140
 msgid ""
 "To remove any links for a particular square (both incoming and outgoing), "
 "left-drag it off the grid. To remove a whole chain, right-drag any square in "
@@ -5472,7 +5524,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3115
+#: puzzles.but:3147
 msgid ""
 "You can also use the cursor keys to move around the grid squares and lines. "
 "Pressing the return key when over a square starts a link operation, and "
@@ -5483,17 +5535,17 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3119
+#: puzzles.but:3151
 msgid "\\I{parameters, for Signpost}Signpost parameters"
 msgstr ""
 
 #. type: e{#1}
-#: puzzles.but:3128
+#: puzzles.but:3160
 msgid "Force start/end to corners"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3132
+#: puzzles.but:3164
 msgid ""
 "If true, the start and end squares are always placed in opposite corners "
 "(the start at the top left, and the end at the bottom right). If false the "
@@ -5501,53 +5553,53 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3134
+#: puzzles.but:3166
 msgid "\\I{preferences, for Signpost}Signpost user preferences"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3138
+#: puzzles.but:3170
 msgid ""
 "On platforms that support user preferences, the \\q{Preferences} option on "
 "the \\q{Game} menu will let you configure the style of the victory effect."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3141
+#: puzzles.but:3173
 msgid "\\i{Range}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3143
+#: puzzles.but:3175
 msgid "\\cfg{winhelp-topic}{games.range}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3147
+#: puzzles.but:3179
 msgid ""
 "You have a grid of squares; some squares contain numbers.  Your job is to "
 "colour some of the squares black, such that several criteria are satisfied:"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3149
+#: puzzles.but:3181
 msgid "no square with a number is coloured black."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3151
+#: puzzles.but:3183
 msgid "no two black squares are adjacent (horizontally or vertically)."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3154
+#: puzzles.but:3186
 msgid ""
 "for any two white squares, there is a path between them using only white "
 "squares."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3160
+#: puzzles.but:3192
 msgid ""
 "for each square with a number, that number denotes the total number of white "
 "squares reachable from that square going in a straight line in any "
@@ -5556,7 +5608,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3166
+#: puzzles.but:3198
 msgid ""
 "For instance, a square containing the number one must have four black "
 "squares as its neighbours by the last criterion; but then it's impossible "
@@ -5565,7 +5617,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3170
+#: puzzles.but:3202
 msgid ""
 "Credit for this puzzle goes to \\i{Nikoli}, who have variously called it "
 "\\q{Kurodoko}, \\q{Kuromasu} or \\q{Where is Black Cells}.  \\k{nikoli-"
@@ -5573,24 +5625,24 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3172
+#: puzzles.but:3204
 msgid "Range was contributed to this collection by Jonas K\\u00F6{oe}lker."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3175
+#: puzzles.but:3207
 msgid ""
-"\\W{https://www.nikoli.co.jp/en/puzzles/kurodoko/}\\cw{https://www.nikoli.co."
-"jp/en/puzzles/kurodoko/}"
+"\\W{https://www.nikoli.co.jp/en/puzzles/kurodoko/}\\cw{https://"
+"www.nikoli.co.jp/en/puzzles/kurodoko/}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3177
+#: puzzles.but:3209
 msgid "\\I{controls, for Range}Range controls"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3185
+#: puzzles.but:3217
 msgid ""
 "Click with the left button to paint a square black, or with the right button "
 "to mark a square with a dot to indicate that you are sure it should \\e{not} "
@@ -5600,7 +5652,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3191
+#: puzzles.but:3223
 msgid ""
 "You can also use the cursor keys to move around the grid squares.  Pressing "
 "Return does the same as clicking with the left button, while pressing Space "
@@ -5609,27 +5661,27 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3196
+#: puzzles.but:3228
 msgid "\\I{parameters, for Range}Range parameters"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3205
+#: puzzles.but:3237
 msgid "\\I{preferences, for Range}Range user preferences"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3212
+#: puzzles.but:3244
 msgid "\\i{Pearl}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3214
+#: puzzles.but:3246
 msgid "\\cfg{winhelp-topic}{games.pearl}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3222
+#: puzzles.but:3254
 msgid ""
 "You have a grid of squares. Your job is to draw lines between the centres of "
 "horizontally or vertically adjacent squares, so that the lines form a single "
@@ -5640,28 +5692,28 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3225
+#: puzzles.but:3257
 msgid ""
 "Some of the squares contain black and white circles, which are clues that "
 "the loop must satisfy."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3228
+#: puzzles.but:3260
 msgid ""
 "A black circle in a square indicates that that square is a corner, but "
 "neither of the squares adjacent to it in the loop is also a corner."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3231
+#: puzzles.but:3263
 msgid ""
 "A white circle indicates that the square is a straight edge, but \\e{at "
 "least one} of the squares adjacent to it in the loop is a corner."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3236
+#: puzzles.but:3268
 msgid ""
 "(In both cases, the clue only constrains the two squares adjacent \\e{in the "
 "loop}, that is, the squares that the loop passes into after leaving the clue "
@@ -5670,38 +5722,38 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3239
+#: puzzles.but:3271
 msgid ""
 "Credit for this puzzle goes to \\i{Nikoli}, who call it \\q{Masyu}.  "
 "\\k{nikoli-pearl}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3241
+#: puzzles.but:3273
 msgid "Thanks to James Harvey for assistance with the implementation."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3244
+#: puzzles.but:3276
 msgid ""
 "\\W{https://www.nikoli.co.jp/en/puzzles/masyu/}\\cw{https://www.nikoli.co.jp/"
 "en/puzzles/masyu/}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3246
+#: puzzles.but:3278
 msgid "\\I{controls, for Pearl}Pearl controls"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3251
+#: puzzles.but:3283
 msgid ""
 "Click with the left button on a grid edge to draw a segment of the loop "
 "through that edge, or to remove a segment once it is drawn."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3256
+#: puzzles.but:3288
 msgid ""
 "Drag with the left button through a series of squares to draw more than one "
 "segment of the loop in one go. Alternatively, drag over an existing part of "
@@ -5710,7 +5762,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3262
+#: puzzles.but:3294
 msgid ""
 "Click with the right button on a grid edge to mark it with a cross, "
 "indicating that you are sure the loop does not go through that edge.  (For "
@@ -5720,7 +5772,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3268
+#: puzzles.but:3300
 msgid ""
 "Alternatively, use the cursor keys to move the cursor.  Use the Enter key to "
 "begin and end keyboard \\q{drag} operations.  Use the Space, Escape or "
@@ -5729,24 +5781,24 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3271
+#: puzzles.but:3303
 msgid ""
 "Pressing Control-Shift-arrowkey or Shift-arrowkey simulates a left or right "
 "click, respectively, on the edge in the direction of the key."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3275
+#: puzzles.but:3307
 msgid "\\I{parameters, for Pearl}Pearl parameters"
 msgstr ""
 
 #. type: e{#1}
-#: puzzles.but:3288
+#: puzzles.but:3320
 msgid "Allow unsoluble"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3293
+#: puzzles.but:3325
 msgid ""
 "If this is set, then the game will be generated in the simplest way: every "
 "clue square that can possibly be provided will be shown, and the generator "
@@ -5754,7 +5806,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3302
+#: puzzles.but:3334
 msgid ""
 "This speeds up game generation, and allows much larger grids to be played. "
 "At least one possible solution will still always exist, but there's no "
@@ -5763,12 +5815,12 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3304
+#: puzzles.but:3336
 msgid "\\I{preferences, for Pearl}Pearl user preferences"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3312
+#: puzzles.but:3344
 msgid ""
 "On platforms that support user preferences, the \\q{Preferences} option on "
 "the \\q{Game} menu will let you configure the style of the game display. "
@@ -5779,17 +5831,17 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3315
+#: puzzles.but:3347
 msgid "\\i{Undead}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3317
+#: puzzles.but:3349
 msgid "\\cfg{winhelp-topic}{games.undead}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3321
+#: puzzles.but:3353
 msgid ""
 "You are given a grid of squares, some of which contain diagonal mirrors. "
 "Every square which is not a mirror must be filled with one of three types of "
@@ -5797,7 +5849,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3326
+#: puzzles.but:3358
 msgid ""
 "Vampires can be seen directly, but are invisible when reflected in mirrors. "
 "Ghosts are the opposite way round: they can be seen in mirrors, but are "
@@ -5805,7 +5857,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3334
+#: puzzles.but:3366
 msgid ""
 "You are also told the total number of each type of monster in the grid. Also "
 "around the edge of the grid are written numbers, which indicate how many "
@@ -5816,46 +5868,47 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3337
+#: puzzles.but:3369
 msgid ""
 "This puzzle type was invented by David Millar, under the name \\q{Haunted "
 "Mirror Maze}. See \\k{janko-undead} for more details."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3339
+#: puzzles.but:3371
 msgid "Undead was contributed to this collection by Steffen Bauer."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3342
+#: puzzles.but:3374
 msgid ""
-"\\W{http://www.janko.at/Raetsel/Spukschloss/index.htm}\\cw{http://www.janko."
-"at/Raetsel/Spukschloss/index.htm}"
+"\\W{http://www.janko.at/Raetsel/Spukschloss/index.htm}\\cw{http://"
+"www.janko.at/Raetsel/Spukschloss/index.htm}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3344
+#: puzzles.but:3376
 msgid "\\I{controls, for Undead}Undead controls"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3348
+#: puzzles.but:3380
 msgid "Undead has a similar control system to Solo, Unequal and Keen."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3355
+#: puzzles.but:3388
 msgid ""
 "To play Undead, click the mouse in any empty square and then type a letter "
 "or number on the keyboard indicating the type of monster: \\q{G} or \\q{1} "
 "for a ghost, \\q{V} or \\q{2} for a vampire, or \\q{Z} or \\q{3} for a "
-"zombie. If you make a mistake, click the mouse in the incorrect square and "
-"press Space to clear it again (or use the Undo feature)."
+"zombie. You can also click on a monster in the counts at the top to place it "
+"in the highlighted square. If you make a mistake, click the mouse in the "
+"incorrect square and press Space to clear it again (or use the Undo feature)."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3361
+#: puzzles.but:3394
 msgid ""
 "If you \\e{right}-click in a square and then type a letter or number, the "
 "corresponding monster will be shown in reduced size in that square, as a "
@@ -5865,7 +5918,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3367
+#: puzzles.but:3400
 msgid ""
 "The game pays no attention to pencil marks, so exactly what you use them for "
 "is up to you: you can use them as reminders that a particular square needs "
@@ -5875,14 +5928,14 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3370
+#: puzzles.but:3403
 msgid ""
 "To erase a single pencil mark, right-click in the square and type the same "
 "letter or number again."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3374
+#: puzzles.but:3407
 msgid ""
 "All pencil marks in a square are erased when you left-click and type a "
 "monster letter, or when you left-click and press Space. Right-clicking and "
@@ -5890,7 +5943,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3380
+#: puzzles.but:3413
 msgid ""
 "As for Solo, the cursor keys can be used in conjunction with the letter keys "
 "to place monsters or pencil marks. Use the cursor keys to move a highlight "
@@ -5900,7 +5953,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3384
+#: puzzles.but:3417
 msgid ""
 "If you prefer plain letters of the alphabet to cute monster pictures, you "
 "can press \\q{A} to toggle between showing the monsters as monsters or "
@@ -5908,35 +5961,54 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3391
+#: puzzles.but:3423
+msgid ""
+"Pressing \\q{C} or right-clicking any monster count at the top will cycle "
+"through three styles of monster counts: the total monsters to be placed of "
+"each type, the number remaining that have yet to be placed (shown as "
+"negative to distinguish it from the first style), or the number placed so "
+"far followed by a slash and the total count."
+msgstr ""
+
+#. type: Plain text
+#: puzzles.but:3427
+msgid ""
+"Left-clicking a clue will mark it as done (grey it out), or unmark it if it "
+"is already marked. The counts at top will automatically gray out when the "
+"correct number of monsters have been placed."
+msgstr ""
+
+#. type: Plain text
+#: puzzles.but:3431
 msgid "\\I{parameters, for Undead}Undead parameters"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3404
+#: puzzles.but:3444
 msgid "\\I{preferences, for Undead}Undead user preferences"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3408
+#: puzzles.but:3449
 msgid ""
 "On platforms that support user preferences, the \\q{Preferences} option on "
 "the \\q{Game} menu will let you configure whether Undead uses letters or "
-"pictures to represent monsters."
+"pictures to represent monsters and how to display monster counts at the top. "
+"Unlike the \\q{A} and \\q{C} keys, these will persist between games."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3411
+#: puzzles.but:3452
 msgid "\\i{Unruly}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3413
+#: puzzles.but:3454
 msgid "\\cfg{winhelp-topic}{games.unruly}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3419
+#: puzzles.but:3460
 msgid ""
 "You are given a grid of squares, which you must colour either black or "
 "white. Some squares are provided as clues; the rest are left for you to fill "
@@ -5946,31 +6018,31 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3422
+#: puzzles.but:3463
 msgid ""
 "This puzzle type was invented by Adolfo Zanellati, under the name \\q{Tohu "
 "wa Vohu}. See \\k{janko-unruly} for more details."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3424
+#: puzzles.but:3465
 msgid "Unruly was contributed to this collection by Lennard Sprong."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3427
+#: puzzles.but:3468
 msgid ""
-"\\W{http://www.janko.at/Raetsel/Tohu-Wa-Vohu/index.htm}\\cw{http://www.janko."
-"at/Raetsel/Tohu-Wa-Vohu/index.htm}"
+"\\W{http://www.janko.at/Raetsel/Tohu-Wa-Vohu/index.htm}\\cw{http://"
+"www.janko.at/Raetsel/Tohu-Wa-Vohu/index.htm}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3429
+#: puzzles.but:3470
 msgid "\\I{controls, for Unruly}Unruly controls"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3437
+#: puzzles.but:3478
 msgid ""
 "To play Unruly, click the mouse in a square to change its colour.  Left-"
 "clicking an empty square will turn it black, and right-clicking will turn it "
@@ -5980,7 +6052,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3442 puzzles.but:3678
+#: puzzles.but:3483 puzzles.but:3719
 msgid ""
 "You can also use the cursor keys to move around the grid. Pressing the "
 "return or space keys will turn an empty square black or white respectively "
@@ -5989,41 +6061,41 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3446
+#: puzzles.but:3487
 msgid "\\I{parameters, for Unruly}Unruly parameters"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3454
+#: puzzles.but:3495
 msgid ""
 "Size of grid in squares. (Note that the rules of the game require both the "
 "width and height to be even numbers.)"
 msgstr ""
 
 #. type: e{#1}
-#: puzzles.but:3460
+#: puzzles.but:3501
 msgid "Unique rows and columns"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3463
+#: puzzles.but:3504
 msgid ""
 "If enabled, no two rows are permitted to have exactly the same pattern, and "
 "likewise columns. (A row and a column can match, though.)"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3465
+#: puzzles.but:3506
 msgid "\\i{Flood}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3467
+#: puzzles.but:3508
 msgid "\\cfg{winhelp-topic}{games.flood}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3474
+#: puzzles.but:3515
 msgid ""
 "You are given a grid of squares, coloured at random in multiple colours. In "
 "each move, you can flood-fill the top left square in a colour of your choice "
@@ -6034,7 +6106,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3479
+#: puzzles.but:3520
 msgid ""
 "Your aim is to make the whole grid the same colour, in as few moves as "
 "possible. The game will set a limit on the number of moves, based on running "
@@ -6043,19 +6115,19 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3482
+#: puzzles.but:3523
 msgid ""
 "I saw this game (with a fixed grid size, fixed number of colours, and fixed "
 "move limit) at http://floodit.appspot.com (no longer accessible)."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3484
+#: puzzles.but:3525
 msgid "\\I{controls, for Flood}Flood controls"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3491
+#: puzzles.but:3532
 msgid ""
 "To play Flood, click the mouse in a square. The top left corner and "
 "everything connected to it will be flood-filled with the colour of the "
@@ -6064,7 +6136,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3495
+#: puzzles.but:3536
 msgid ""
 "You can also use the cursor keys to move a cursor (outline black square) "
 "around the grid. Pressing the return key will fill the top left corner in "
@@ -6072,17 +6144,17 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3499
+#: puzzles.but:3540
 msgid "\\I{parameters, for Flood}Flood parameters"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3506 puzzles.but:3572
+#: puzzles.but:3547 puzzles.but:3613
 msgid "Size of the grid, in squares."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3512
+#: puzzles.but:3553
 msgid ""
 "Number of colours used to fill the grid. Must be at least 3 (with two "
 "colours there would only be one legal move at any stage, hence no choice to "
@@ -6090,12 +6162,12 @@ msgid ""
 msgstr ""
 
 #. type: e{#1}
-#: puzzles.but:3514
+#: puzzles.but:3555
 msgid "Extra moves permitted"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3521
+#: puzzles.but:3562
 msgid ""
 "Controls the difficulty of the puzzle, by increasing the move limit. In each "
 "new grid, Flood will run an internal solver to generate its own solution, "
@@ -6106,7 +6178,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3530
+#: puzzles.but:3571
 msgid ""
 "(Note that Flood's internal solver will not necessarily find the shortest "
 "possible solution, though I believe it's pretty close. For a real challenge, "
@@ -6115,17 +6187,17 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3532
+#: puzzles.but:3573
 msgid "\\i{Tracks}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3534
+#: puzzles.but:3575
 msgid "\\cfg{winhelp-topic}{games.tracks}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3539
+#: puzzles.but:3580
 msgid ""
 "You are given a grid of squares, some of which are filled with train tracks. "
 "You need to complete the track from A to B so that the rows and columns "
@@ -6134,24 +6206,24 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3542
+#: puzzles.but:3583
 msgid ""
 "There are only straight and 90 degree curved rails, and the track may not "
 "cross itself."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3544
+#: puzzles.but:3585
 msgid "Tracks was contributed to this collection by James Harvey."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3546
+#: puzzles.but:3587
 msgid "\\I{controls, for Tracks}Tracks controls"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3552
+#: puzzles.but:3593
 msgid ""
 "Left-clicking on an edge between two squares adds a track segment between "
 "the two squares. Right-clicking on an edge adds a cross on the edge, "
@@ -6159,7 +6231,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3557
+#: puzzles.but:3598
 msgid ""
 "Left-clicking in a square adds a colour indicator showing that you know the "
 "square must contain a track, even if you don't know which edges it crosses "
@@ -6168,7 +6240,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3561
+#: puzzles.but:3602
 msgid ""
 "Left- or right-dragging between squares allows you to lay a straight line of "
 "is-track or is-not-track indicators, useful for filling in rows or columns "
@@ -6176,12 +6248,12 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3565
+#: puzzles.but:3606
 msgid "\\I{parameters, for Tracks}Tracks parameters"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3578
+#: puzzles.but:3619
 msgid ""
 "Controls the difficulty of the generated puzzle: at Tricky level, you are "
 "required to make more deductions regarding disregarding moves that would "
@@ -6189,12 +6261,12 @@ msgid ""
 msgstr ""
 
 #. type: e{#1}
-#: puzzles.but:3580
+#: puzzles.but:3621
 msgid "Disallow consecutive 1 clues"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3587
+#: puzzles.but:3628
 msgid ""
 "Controls whether the Tracks game generation permits two adjacent rows or "
 "columns to have a 1 clue, or permits the row or column of the track's "
@@ -6204,17 +6276,17 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3590
+#: puzzles.but:3631
 msgid "\\i{Palisade}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3592
+#: puzzles.but:3633
 msgid "\\cfg{winhelp-topic}{games.palisade}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3598
+#: puzzles.but:3639
 msgid ""
 "You're given a grid of squares, some of which contain numbers.  Your goal is "
 "to subdivide the grid into contiguous regions, all of the same (given) size, "
@@ -6223,36 +6295,36 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3601
+#: puzzles.but:3642
 msgid ""
 "Credit for this puzzle goes to \\i{Nikoli}, who call it \\q{Five Cells}.  "
 "\\k{nikoli-palisade}."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3603
+#: puzzles.but:3644
 msgid "Palisade was contributed to this collection by Jonas K\\u00F6{oe}lker."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3606
+#: puzzles.but:3647
 msgid ""
-"\\W{https://www.nikoli.co.jp/en/puzzles/five_cells/}\\cw{https://www.nikoli."
-"co.jp/en/puzzles/five_cells/}"
+"\\W{https://www.nikoli.co.jp/en/puzzles/five_cells/}\\cw{https://"
+"www.nikoli.co.jp/en/puzzles/five_cells/}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3608
+#: puzzles.but:3649
 msgid "\\I{controls, for Palisade}Palisade controls"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3610
+#: puzzles.but:3651
 msgid "Left-click to place an edge.  Right-click to indicate \\q{no edge}."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3619
+#: puzzles.but:3660
 msgid ""
 "Alternatively, the arrow keys will move a keyboard cursor. Depending on the "
 "\\q{Cursor mode} preference (see \\k{palisade-prefs}), the cursor will "
@@ -6264,27 +6336,27 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3623
+#: puzzles.but:3664
 msgid "\\I{parameters, for Palisade}Palisade parameters"
 msgstr ""
 
 #. type: e{#1}
-#: puzzles.but:3632
+#: puzzles.but:3673
 msgid "Region size"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3634
+#: puzzles.but:3675
 msgid "The size of the regions into which the grid must be subdivided."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3636
+#: puzzles.but:3677
 msgid "\\I{preferences, for Palisade}Palisade user preferences"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3641
+#: puzzles.but:3682
 msgid ""
 "On platforms that support user preferences, the \\q{Preferences} option on "
 "the \\q{Game} menu will let you configure the behavior of the cursor keys to "
@@ -6293,23 +6365,23 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3643
+#: puzzles.but:3684
 msgid "\\i{Mosaic}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3645
+#: puzzles.but:3686
 msgid "\\cfg{winhelp-topic}{games.mosaic}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3648
+#: puzzles.but:3689
 msgid ""
 "You are given a grid of squares, which you must colour either black or white."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3652
+#: puzzles.but:3693
 msgid ""
 "Some squares contain clue numbers. Each clue tells you the number of black "
 "squares in the 3\\times\\.3 region surrounding the clue \\dash "
@@ -6317,7 +6389,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3657
+#: puzzles.but:3698
 msgid ""
 "This game is variously known in other locations as: ArtMosaico, Count and "
 "Darken, Cuenta Y Sombrea, Fill-a-Pix, Fill-In, Komsu Karala, Magipic, "
@@ -6326,7 +6398,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3661
+#: puzzles.but:3702
 msgid ""
 "Mosaic was contributed to this collection by Didi Kohen. Colour design by "
 "Michal Shomer. The implementation is loosely based on \\W{https://github.com/"
@@ -6334,12 +6406,12 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3663
+#: puzzles.but:3704
 msgid "\\I{controls, for Mosaic}Mosaic controls"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3670
+#: puzzles.but:3711
 msgid ""
 "To play Mosaic, click the mouse in a square to change its colour.  Left-"
 "clicking an empty square will turn it black, and right-clicking will turn it "
@@ -6348,24 +6420,24 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3673
+#: puzzles.but:3714
 msgid ""
 "If you hold down the mouse button and drag, you can colour multiple cells in "
 "a single action."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3680
+#: puzzles.but:3721
 msgid "\\I{parameters, for Mosaic}Mosaic parameters"
 msgstr ""
 
 #. type: e{#1}
-#: puzzles.but:3689
+#: puzzles.but:3730
 msgid "Aggressive generation"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3693
+#: puzzles.but:3734
 msgid ""
 "With this option set, the game generator will try harder to eliminate "
 "unnecessary clues on the board. This slows down generation, so it's not "
@@ -6373,17 +6445,17 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3695
+#: puzzles.but:3736
 msgid "\\I{MIT licence}\\ii{Licence}"
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3697
+#: puzzles.but:3738
 msgid "This software is \\i{copyright} 2004-2024 Simon Tatham."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3703
+#: puzzles.but:3744
 msgid ""
 "Portions copyright Richard Boulton, James Harvey, Mike Pinna, Jonas "
 "K\\u00F6{oe}lker, Dariusz Olszewski, Michael Schierl, Lambros Lambrou, Bernd "
@@ -6392,15 +6464,15 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3708
+#: puzzles.but:3749
 msgid ""
-"The notice below applies to the software as distributed at https://github."
-"com/chrisboyle/sgtpuzzles and does not apply to the additional graphics "
-"distributed in the Google Play Store version."
+"The notice below applies to the software as distributed at https://"
+"github.com/chrisboyle/sgtpuzzles and does not apply to the additional "
+"graphics distributed in the Google Play Store version."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3716
+#: puzzles.but:3757
 msgid ""
 "Permission is hereby granted, free of charge, to any person obtaining a copy "
 "of this software and associated documentation files (the \\q{Software}), to "
@@ -6411,14 +6483,14 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3719
+#: puzzles.but:3760
 msgid ""
 "The above copyright notice and this permission notice shall be included in "
 "all copies or substantial portions of the Software."
 msgstr ""
 
 #. type: Plain text
-#: puzzles.but:3728
+#: puzzles.but:3769
 msgid ""
 "THE SOFTWARE IS PROVIDED \\q{AS IS}, WITHOUT WARRANTY OF ANY KIND, EXPRESS "
 "OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, "
@@ -6430,136 +6502,136 @@ msgid ""
 msgstr ""
 
 #. type: IM{#1}
-#: puzzles.but:3729
+#: puzzles.but:3770
 msgid "command-line"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:3729
+#: puzzles.but:3770
 #, no-wrap
 msgid "{command line} command line"
 msgstr ""
 
 #. type: IM{#1}
-#: puzzles.but:3731 puzzles.but:3732
+#: puzzles.but:3772 puzzles.but:3773
 #, no-wrap
 msgid "default parameters, specifying"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:3732
+#: puzzles.but:3773
 #, no-wrap
 msgid "preferences, specifying default"
 msgstr ""
 
 #. type: IM{#1}
-#: puzzles.but:3734 puzzles.but:3735
+#: puzzles.but:3775 puzzles.but:3776
 #, no-wrap
 msgid "Unix"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:3735
+#: puzzles.but:3776
 #, no-wrap
 msgid "Linux"
 msgstr ""
 
 #. type: IM{#1}
-#: puzzles.but:3737 puzzles.but:3738
+#: puzzles.but:3778 puzzles.but:3779
 #, no-wrap
 msgid "generating game IDs"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:3738
+#: puzzles.but:3779
 #, no-wrap
 msgid "game ID, generating"
 msgstr ""
 
 #. type: IM{#1}
-#: puzzles.but:3740
+#: puzzles.but:3781
 msgid "specific"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:3740
+#: puzzles.but:3781
 #, no-wrap
 msgid "\\q{Specific}, menu option"
 msgstr ""
 
 #. type: IM{#1}
-#: puzzles.but:3741
+#: puzzles.but:3782
 msgid "custom"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:3741
+#: puzzles.but:3782
 #, no-wrap
 msgid "\\q{Custom}, menu option"
 msgstr ""
 
 #. type: IM{#1}
-#: puzzles.but:3743 puzzles.but:3744
+#: puzzles.but:3784 puzzles.but:3785
 #, no-wrap
 msgid "game ID"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:3744
+#: puzzles.but:3785
 #, no-wrap
 msgid "ID, game"
 msgstr ""
 
 #. type: IM{#1}
-#: puzzles.but:3745 puzzles.but:3746 puzzles.but:3747
+#: puzzles.but:3786 puzzles.but:3787 puzzles.but:3788
 #, no-wrap
 msgid "ID format"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:3746
+#: puzzles.but:3787
 #, no-wrap
 msgid "format, ID"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:3747
+#: puzzles.but:3788
 #, no-wrap
 msgid "game ID, format"
 msgstr ""
 
 #. type: IM{#1}
-#: puzzles.but:3749 puzzles.but:3750
+#: puzzles.but:3790 puzzles.but:3791
 #, no-wrap
 msgid "keys"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:3750
+#: puzzles.but:3791
 #, no-wrap
 msgid "shortcuts (keyboard)"
 msgstr ""
 
 #. type: IM{#1}
-#: puzzles.but:3752 puzzles.but:3753
+#: puzzles.but:3793 puzzles.but:3794
 #, no-wrap
 msgid "initial state"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:3753
+#: puzzles.but:3794
 #, no-wrap
 msgid "state, initial"
 msgstr ""
 
 #. type: IM{#1}
-#: puzzles.but:3755 puzzles.but:3756
+#: puzzles.but:3796 puzzles.but:3797
 #, no-wrap
 msgid "MIT licence"
 msgstr ""
 
 #. type: IM
-#: puzzles.but:3756
+#: puzzles.but:3797
 #, no-wrap
 msgid "licence, MIT"
 msgstr ""

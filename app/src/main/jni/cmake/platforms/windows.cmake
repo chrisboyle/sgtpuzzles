@@ -31,11 +31,15 @@ if(CMAKE_C_COMPILER_ID MATCHES "MSVC")
 
   set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} \
 /wd4244 /wd4267 /wd4018 /wd4146 /wd4305")
+
+  # Set the C standards version to C11. This prevents a very loud and
+  # annoying warning from the pervasive #include <tgmath.h>.
+  set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} /std:c11")
 endif()
 
 function(get_platform_puzzle_extra_source_files OUTVAR NAME AUXILIARY)
   if(NOT AUXILIARY)
-    set(${OUTVAR} ${CMAKE_SOURCE_DIR}/puzzles.rc PARENT_SCOPE)
+    set(${OUTVAR} ${PUZZLES_ROOT_DIR}/puzzles.rc PARENT_SCOPE)
   endif()
 endfunction()
 
@@ -61,7 +65,7 @@ else()
 endif()
 
 # Get the first line of LICENCE to put into VERSIONINFO resources.
-file(READ "${CMAKE_SOURCE_DIR}/LICENCE" LICENCE_TEXT)
+file(READ "${PUZZLES_ROOT_DIR}/LICENCE" LICENCE_TEXT)
 set(copyright_regex "This software is copyright ([^\n]*[^\n.])\\.?\n")
 string(REGEX MATCH "${copyright_regex}" COPYRIGHT_NOTICE "${LICENCE_TEXT}")
 string(REGEX REPLACE "${copyright_regex}" "\\1"

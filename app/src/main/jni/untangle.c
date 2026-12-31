@@ -2071,5 +2071,9 @@ const struct game thegame = {
 #endif
     false,			       /* wants_statusbar */
     false, NULL,                       /* timing_state */
-    SOLVE_ANIMATES,		       /* flags */
+#ifdef EDITOR
+    SOLVE_ANIMATES | REQUIRE_RBUTTON,  /* flags */
+#else
+    SOLVE_ANIMATES,                    /* flags */
+#endif
 };

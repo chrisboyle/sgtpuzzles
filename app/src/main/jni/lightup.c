@@ -1966,6 +1966,9 @@ static char *interpret_move(const game_state *state, game_ui *ui,
     int cx = -1, cy = -1;
     unsigned int flags;
     char buf[80], *nullret = MOVE_NO_EFFECT, *empty = MOVE_UI_UPDATE, c;
+    bool stylus = button & MOD_STYLUS;
+
+    button = STRIP_BUTTON_MODIFIERS(button);
 
     if (button == LEFT_BUTTON || button == RIGHT_BUTTON) {
         if (ui->cur_visible)
@@ -2000,19 +2003,19 @@ static char *interpret_move(const game_state *state, game_ui *ui,
         if (flags & F_BLACK)
             return nullret;
         if (action == FLIP_LIGHT) {
-#ifdef STYLUS_BASED
-            if (flags & F_IMPOSSIBLE || flags & F_LIGHT) c = 'I'; else c = 'L';
-#else
-            if (flags & F_IMPOSSIBLE) return nullret;
-            c = 'L';
-#endif
+            if (stylus) {
+                if (flags & F_IMPOSSIBLE || flags & F_LIGHT) c = 'I'; else c = 'L';
+            } else {
+                if (flags & F_IMPOSSIBLE) return nullret;
+                c = 'L';
+            }
         } else {
-#ifdef STYLUS_BASED
-            if (flags & F_IMPOSSIBLE || flags & F_LIGHT) c = 'L'; else c = 'I';
-#else
-            if (flags & F_LIGHT) return nullret;
-            c = 'I';
-#endif
+            if (stylus) {
+                if (flags & F_IMPOSSIBLE || flags & F_LIGHT) c = 'L'; else c = 'I';
+            } else {
+                if (flags & F_LIGHT) return nullret;
+                c = 'I';
+            }
         }
         sprintf(buf, "%c%d,%d", (int)c, cx, cy);
         break;
@@ -2413,7 +2416,7 @@ const struct game thegame = {
 #endif
     false,			       /* wants_statusbar */
     false, NULL,                       /* timing_state */
-    0,				       /* flags */
+    STYLUS_SUPPORT,		       /* flags */
 };
 
 #ifdef STANDALONE_SOLVER

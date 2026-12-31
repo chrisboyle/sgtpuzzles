@@ -449,8 +449,8 @@ accessible preset parameters for most games.
 
 The function is called with \c{i} equal to the index of the preset
 required (numbering from zero). It returns \cw{false} if that preset
-does not exist (if \c{i} is less than zero or greater than the
-largest preset index). Otherwise, it sets \c{*params} to point at a
+does not exist (if \c{i} is less than zero or greater than or equal to
+the largest preset index). Otherwise, it sets \c{*params} to point at a
 newly allocated \c{game_params} structure containing the preset
 information, sets \c{*name} to point at a newly allocated C string
 containing the preset title (to go on the \q{Type} menu), and
@@ -1060,9 +1060,9 @@ divide mouse coordinates by it.)
 
 \b Returning \cw{MOVE_UNUSED} or \cw{MOVE_NO_EFFECT} indicates that no
 action whatsoever occurred in response to the input event; the puzzle
-was not interested in it at all.  The distinction between this is that
+was not interested in it at all.  The distinction between these is that
 \cw{MOVE_NO_EFFECT} implies that the state of the game is what makes
-the event uninteresting, while \cw{MOVE_NO_EFFECT} means that the
+the event uninteresting, while \cw{MOVE_UNUSED} means that the
 event is intrinsically uninteresting.  For example, a mouse click on
 an already-revealed square in Mines might return \cw{MOVE_NO_EFFECT}
 while a click outside the board would return \cw{MOVE_UNUSED}.
@@ -1148,6 +1148,12 @@ the \c{button} parameter:
 \dd These indicate that the Control or Shift key was pressed alongside
 the key. They only apply to the cursor keys and the ASCII horizontal
 tab character \cw{\\t}, not to mouse buttons or anything else.
+
+\dt \cw{MOD_STYLUS}
+
+\dd This indicates that the button event came from a stylus or touch
+device, rather than a mouse. This applies to all mouse events, but
+only if the \cw{STYLUS_SUPPORT} flag is set.
 
 \dt \cw{MOD_NUM_KEYPAD}
 
@@ -1901,6 +1907,12 @@ without the use of number-key input. On some PDA platforms it causes
 an emulated number pad to appear on the screen. Similarly to
 \cw{REQUIRE_RBUTTON}, a puzzle need not specify this simply if its
 use of the number keys is not critical.
+
+\dt \cw{STYLUS_SUPPORT}
+
+\dd This flag indicates that the puzzle may handle stylus or touch
+events differently from mouse events. The \cw{MOD_STYLUS} modifier
+will be set appropriately on each button event.
 
 \H{backend-initiative} Things a back end may do on its own initiative
 

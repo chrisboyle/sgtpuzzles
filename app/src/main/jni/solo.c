@@ -4740,8 +4740,8 @@ static char *interpret_move(const game_state *state, game_ui *ui,
             return MOVE_UI_UPDATE;
         }
     } else if (button == LEFT_BUTTON || button == RIGHT_BUTTON) {
-        ui->hshow = 0;
-        ui->hpencil = 0;
+        ui->hshow = false;
+        ui->hpencil = false;
         return MOVE_UI_UPDATE;
     }
     if (IS_CURSOR_MOVE(button)) {
@@ -4794,8 +4794,8 @@ static char *interpret_move(const game_state *state, game_ui *ui,
                 anypencil = anypencil ||
                     state->pencil[(ui->hy*cr+ui->hx) * cr + i];
             if (!anypencil) {
-                /* ... except to remove the cursor in mouse mode. */
-                /* Android: ...except if the keep-highlight preference is on. */
+                /* ... except to remove the cursor in mouse mode, unless
+                 * Android's keep-highlight preference is on. */
                 if (!ui->hcursor && !ui->pencil_keep_highlight) {
                     ui->hshow = false;
                     return MOVE_UI_UPDATE;

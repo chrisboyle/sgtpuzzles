@@ -1551,8 +1551,8 @@ static char *interpret_move(const game_state *state, game_ui *ui,
             sprintf(buf, "%c%d,%d", 'D', tx, ty);
             return dupstr(buf);
         } else {
-            ui->hshow = 0;
-            ui->hpencil = 0;
+            ui->hshow = false;
+            ui->hpencil = false;
             return MOVE_UI_UPDATE;
         }
     }

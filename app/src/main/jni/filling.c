@@ -1302,24 +1302,20 @@ static const char *validate_desc(const game_params *params, const char *desc)
 static key_label *game_request_keys(const game_params *params, int *nkeys, int *arrow_mode)
 {
     int i;
-    key_label *keys = snewn(11, key_label);
+    key_label *keys = snewn(10, key_label);
 
-    *nkeys = 11;
+    *nkeys = 10;
     *arrow_mode = ANDROID_ARROWS_LEFT_RIGHT;
 
-    for(i = 1; i < 10; ++i)
+    for(i = 0; i < 9; ++i)
     {
-        keys[i-1].button = '0' + i;
-        keys[i-1].label = NULL;
-        keys[i-1].needs_arrows = false;
+        keys[i].button = '1' + i;
+        keys[i].label = NULL;
+        keys[i].needs_arrows = false;
     }
-    keys[9].button = '0';
+    keys[9].button = '\b';
     keys[9].label = NULL;
     keys[9].needs_arrows = false;
-
-    keys[10].button = '\b';
-    keys[10].label = NULL;
-    keys[10].needs_arrows = false;
 
     return keys;
 }

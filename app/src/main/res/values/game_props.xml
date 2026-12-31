@@ -44,6 +44,7 @@
 	<color name="mines_night_colour_query">#888888</color>
 	<color name="mines_night_colour_highlight">#666666</color>
 	<color name="mines_night_colour_lowlight">#222222</color>
+	<color name="mines_night_colour_cyclic_arrow">#666666</color>
 	<color name="net_night_colour_border">#777777</color>
 	<color name="net_night_colour_endpoint">#3636b3</color>
 	<color name="net_night_colour_locked">#555555</color>

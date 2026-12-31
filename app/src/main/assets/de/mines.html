@@ -12,6 +12,15 @@
 <style type="text/css">body { word-wrap: break-word; } body.night { color: #dddddd; background: #000000; } body.night a:link { color: #8888ff; } body.night a:visited { color: #cc88ff; }</style></head>
 <body>
 <p><a href="solo.html">Previous</a> | <a href="index.html">Contents</a> | <a href="docindex.html">Index</a> | <a href="samegame.html">Next</a></p>
+
+<ul>
+<li><a href="#C12">Chapter 12: Mines</a>
+<ul>
+<li><a href="#S12.1">12.1 Mines-Steuerung</a></li>
+<li><a href="#S12.2">12.2 Mines-Parameter</a></li>
+<li><a href="#S12.3">12.3 Mines user preferences</a></li>
+</ul></li>
+</ul>
 <h1><a name="C12"></a>Chapter 12: <a name="i0"></a>Mines</h1>
 <p>
 Sie bekommen ein Gitter mit abgedeckten Quadraten, von denen einige Minen enthalten, Sie aber nicht wissen, welche. Ihr Aufgabe besteht darin, jedes Quadrat aufzudecken, das <em>keine</em> Mine enth&#228;lt. Falls Sie ein Quadrat aufdecken, das eine Mine enth&#228;lt, dann verlieren Sie. Falls Sie ein Quadrat aufdecken, das keine Mine enth&#228;lt, erfahren Sie, wieviele Minen sich in den benachbarten acht Quadraten befinden.
@@ -22,6 +31,12 @@ Dieses Spiel muss nicht vorgestellt werden. Es wurde mit Windows popul&#228;r, e
 <p>
 Diese Version verf&#252;gt &#252;ber eine ungew&#246;hnliche Eigenschaft. Standardm&#228;&#223;ig generiert es die Minen in Positionen, bei denen sichergestellt ist, dass Sie nie <em>raten</em> m&#252;ssen, wo sich eine Mine befindet, sie k&#246;nnen dies immer logisch schlussfolgern. Daher werden Sie niemals, wie das in anderen Versionen passieren kann, zu den letzten vier Quadraten kommen und entdecken, dass zwei Minen verblieben sind Sie aber keine M&#246;glichkeit haben zu wissen, wo diese sind.
 </p>
+<p>
+You can also play the same game on various other tilings, similarly to Loopy (<a href="loopy.html#C23">chapter 23</a>). In other tilings, the &#8216;neighbours&#8217; of a tile are taken to be any tile that touches it, <em>even if only at a corner</em>. This means that on some grids &#8211; the triangular grid, in particular &#8211; a tile can have a <em>lot</em> of neighbours!
+</p>
+<p>
+The simplest types of tiling &#8211; squares, triangles and hexagons &#8211; also have a &#8216;wrapping&#8217; mode, in which the left side of the grid is considered adjacent to the right side, and the top adjacent to the bottom, similar to the &#8216;Walls wrap around&#8217; option in Net (<a href="net.html#S3.2">section 3.2</a>).
+</p>
 <h2><a name="S12.1"></a>12.1 <a name="i1"></a>Mines-Steuerung</h2>
 <p>
 <em>Unter Android muss man dr&#252;cken statt links klicken und langes dr&#252;cken statt rechts klicken. Wo dieses Handbuch Buchstaben auf der Tastatur erw&#228;hnt, k&#246;nnen diese als Bildzeichen am Fu&#223; des Bildschirms gefunden werden (Strg und Umschalt sind nicht verf&#252;gbar). Es gibt auch ein optionaler Nacht-Modus, in dem dunklere Farben verwendet werden.</em>
@@ -30,19 +45,19 @@ Diese Version verf&#252;gt &#252;ber eine ungew&#246;hnliche Eigenschaft. Standa
 Dieses Spiel wird mit der Maus gespielt.
 </p>
 <p>
-Falls Sie auf ein bedecktes Quadrat linksklicken, wird es aufgedeckt.
+If you left-click in a covered space, it will be uncovered.
 </p>
 <p>
-Falls Sie auf ein bedecktes Quadrat rechtsklicken, wird eine Flagge platziert, die anzeigt, dass darunter eine Mine vermutet wird. Aus Sicherheitsgr&#252;nden werden markierte Quadrate beim Linksklicken nicht aufgedeckt. Durch Rechtsklick k&#246;nnen Sie aber fehlerhafte Markierungen wieder entfernen.
+If you right-click in a covered space, it will place a flag which indicates that that space is believed to contain a mine. Left-clicking in a marked space will not uncover it, for safety. You can right-click again to remove a mark placed in error.
 </p>
 <p>
-Falls Sie in ein aufgedecktes Quadrat linksklicken, wird die Umgebung des Quadrats &#8216;bereinigt&#8217;. Dies bedeutet: Falls um das Quadrat genausoviele Flaggen markiert wurden wie Minen vorhanden sein sollten, dann werden alle benachbarten abgedeckten Quadrate <em>ohne</em> Flagge aufgedeckt. Sie k&#246;nnen diese Funktion daher benutzen, wenn Sie glauben, dass Sie den Ort aller Minen rund um das Quadrat kennen, um nicht alle verbliebenen Quadrate einzeln durch Klicken aufdecken zu m&#252;ssen.
+If you left-click in an <em>uncovered</em> space, it will &#8216;clear around&#8217; the space. This means: if the space has exactly as many flags surrounding it as it should have mines, then all the covered spaces next to it which are <em>not</em> flagged will be uncovered. So once you think you know the location of all the mines around a space, you can use this function as a shortcut to avoid having to click on each of the remaining spaces one by one.
 </p>
 <p>
-Falls Sie ein Quadrat aufdecken, bei dem sich <em>keine</em> Minen in den benachbarten acht Quadraten befinden, ist es offensichtlich sicher, diese Quadrate ebenfalls aufzudecken. Dies wird f&#252;r Sie automatisch vorgenommen. Daher kann manchmal das Aufdecken eines einzelnen Quadrates eine ganz neues Gebiet zur Erforschung &#246;ffnen.
+If you uncover a space which has <em>no</em> mines in any of the neighbouring spaces, then it is obviously safe to uncover those spaces in turn, and so on if any of them also has no surrounding mines. This will be done for you automatically; so sometimes when you uncover a space, a whole new area will open up to be explored.
 </p>
 <p>
-Sie k&#246;nnen auch die Pfeiltasten zur Bewegung im Minenfeld verwenden. Ein verdecktes Quadrat wird mit der Eingabetaste aufgedeckt und um ein aufgedecktes Quadrat herum wird bereinigt (d.h. dies funktioniert wie bei der linken Maustaste). Durch Dr&#252;cken der Leertaste auf einem verdeckten Quadrat wird eine Flagge angebracht (entsprechend verh&#228;lt sie sich wie die rechten Taste).
+On the default square grid, you can also use the cursor keys to move around the minefield. Pressing the return key in a covered space uncovers it, and in an uncovered space will clear around it (so it acts as the left button), pressing the space bar in a covered space will place a flag (similarly, it acts as the right button).
 </p>
 <p>
 Alle in <a href="common.html#S2.1">section 2.1</a> beschriebenen Aktionen sind auch verf&#252;gbar.
@@ -61,17 +76,13 @@ Die unter &#8216;Custom&#8217; im Men&#252; &#8216;Type&#8217; verf&#252;gbaren 
 <em>Width</em> (Breite), <em>Height</em> (H&#246;he)
 </dt>
 <dd>
-Gr&#246;&#223;e des Gitters in Quadraten
+Gr&#246;&#223;e des Gitters, gemessen in der Anzahl der Regionen horizontal und vertikal. F&#252;r quadratische Gitter ist es klar, wie dies gez&#228;hlt wird; bei anderen Gittern m&#252;ssen Sie ein bisschen Nachdenken, um zu verstehen, wie diese Dimensionen gemessen werden.
 </dd>
 <dt>
 <em>Mines</em>
 </dt>
 <dd>
 Anzahl der Minen im Gitter. Sie k&#246;nnen diese als absolute Minenzahl angeben oder alternativ k&#246;nnen Sie ein <code>%</code>-Zeichen ans Ende setzen, wodurch das Spiel f&#252;r den gew&#252;nschten Anteil an Minen auf Quadraten im Spiel sorgen wird.
-<p>
-Setzen Sie die Minenzahl nicht zu hoch. Bei sehr hohen Dichten kann das Programm ewig suchen, um ein l&#246;sbares Gitter zu ermitteln.
-</p>
-
 </dd>
 <dt>
 <em>Ensure solubility</em>
@@ -79,7 +90,23 @@ Setzen Sie die Minenzahl nicht zu hoch. Bei sehr hohen Dichten kann das Programm
 <dd>
 Wenn diese Option aktiviert ist (sie ist es standardm&#228;&#223;ig) wird Mines sicherstellen, dass das gesamte Gitter komplett vom anf&#228;nglich offenen Platz aus hergeleitet werden kann. Falls Sie die riskanteren Gitter, wie sie von anderen Implementierungen generiert werden, bevorzugen, k&#246;nnen Sie diese Option abschalten.
 </dd>
+<dt>
+<em>Grid type</em>
+</dt>
+<dd>
+Allows you to choose between a selection of types of tiling. Some are more regular than others!
+</dd>
 </dl>
+<h2><a name="S12.3"></a>12.3 <a name="i3"></a>Mines user preferences</h2>
+<p>
+On platforms that support user preferences, the &#8216;Preferences&#8217; option on the &#8216;Game&#8217; menu will let you configure the following setting:
+</p>
+<p>
+&#8216;Highlight adjacent flags when clicking on a clue&#8217;. This is off by default. When it's turned on, left-clicking in an <em>uncovered</em> space (to clear around it) will temporarily highlight all the flagged spaces that are already neighbours of the space you clicked on, until you release the button. This makes it easier to count them, and work out how many more mines you expect to find in the remaining covered neighbours of the space.
+</p>
+<p>
+(If there <em>are</em> any more mines to be found, then the left-click will not open any squares, so the only effect of the click is to display the highlights temporarily.)
+</p>
 
 <hr><address></address></body>
 </html>

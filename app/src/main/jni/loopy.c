@@ -304,6 +304,7 @@ static void check_caches(const solver_state* sstate);
     A("Compass-Dodecagonal",COMPASSDODECAGONAL,2,2)             \
     A("Hats",HATS,6,6)                                          \
     A("Spectres",SPECTRES,6,6)                                  \
+    A("Altair",ALTAIR,2,2)                                      \
     /* end of list */
 /* _("Squares"), _("Triangular"), _("Honeycomb"), _("Snub-Square"), _("Cairo"), _("Great-Hexagonal"), _("Octagonal"), _("Kites"), _("Floret"), _("Dodecagonal"), _("Great-Dodecagonal"), _("Penrose (kite/dart)"), _("Penrose (rhombs)"), _("Great-Great-Dodecagonal") */
 
@@ -579,6 +580,7 @@ static const game_params loopy_presets_more[] = {
     {  3,  3, DIFF_HARD,   LOOPY_GRID_COMPASSDODECAGONAL },
     {  6,  6, DIFF_HARD,   LOOPY_GRID_HATS },
     {  6,  6, DIFF_HARD,   LOOPY_GRID_SPECTRES },
+    {  3,  3, DIFF_HARD,   LOOPY_GRID_ALTAIR },
 #else
     { 10, 10, DIFF_HARD,   LOOPY_GRID_HONEYCOMB },
     {  5,  4, DIFF_HARD,   LOOPY_GRID_GREATHEXAGONAL },
@@ -591,6 +593,7 @@ static const game_params loopy_presets_more[] = {
     {  5,  4, DIFF_HARD,   LOOPY_GRID_COMPASSDODECAGONAL },
     { 10, 10, DIFF_HARD,   LOOPY_GRID_HATS },
     { 10, 10, DIFF_HARD,   LOOPY_GRID_SPECTRES },
+    {  4,  4, DIFF_HARD,   LOOPY_GRID_ALTAIR },
 #endif
 };
 
@@ -3110,6 +3113,7 @@ static char *interpret_move(const game_state *state, game_ui *ui,
     int movelen, movesize;
     char button_char = ' ';
     enum line_state old_state;
+    bool stylus = button & MOD_STYLUS;
 
     if (IS_CURSOR_MOVE(button)) {
         int dx = 0, dy = 0, x = ui->cur_x, y = ui->cur_y;
@@ -3186,10 +3190,10 @@ hitedge:
 	    button_char = 'y';
 	    break;
 	  case LINE_YES:
-#ifdef STYLUS_BASED
-	    button_char = 'n';
-	    break;
-#endif
+	    if (stylus) {
+		button_char = 'n';
+		break;
+	    }
 	  case LINE_NO:
 	    button_char = 'u';
 	    break;
@@ -3204,10 +3208,10 @@ hitedge:
 	    button_char = 'n';
 	    break;
 	  case LINE_NO:
-#ifdef STYLUS_BASED
-	    button_char = 'y';
-	    break;
-#endif
+	    if (stylus) {
+		button_char = 'y';
+		break;
+	    }
 	  case LINE_YES:
 	    button_char = 'u';
 	    break;
@@ -3939,7 +3943,7 @@ const struct game thegame = {
 #endif
     false /* wants_statusbar */,
     false, NULL,                       /* timing_state */
-    0,                                       /* mouse_priorities */
+    STYLUS_SUPPORT,                          /* mouse_priorities */
 };
 
 #ifdef STANDALONE_SOLVER

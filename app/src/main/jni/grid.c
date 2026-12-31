@@ -1397,6 +1397,7 @@ void grid_find_incentre(grid_face *f)
     f->has_incentre = true;
     f->ix = xbest + 0.5;               /* round to nearest */
     f->iy = ybest + 0.5;
+    f->iradius = sqrt(bestdist);
 }
 
 /* ------ Generate various types of grid ------ */
@@ -2304,6 +2305,100 @@ static grid *grid_new_octagonal(int width, int height, const char *desc)
     return g;
 }
 
+#define OCTAGONAL2_TILESIZE 55
+ /* We tweek these somewhat compared to OCTAGOANL to make the two
+  * different faces more equal in size. */
+#define OCTAGONAL2_A 18
+#define OCTAGONAL2_B 41
+
+static const char *grid_validate_params_octagonal2(int width, int height)
+{
+    int a = OCTAGONAL2_A;
+    int b = OCTAGONAL2_B;
+
+    if (width > (INT_MAX - 2*a) / (a + b) ||          /* xextent */
+        height > (INT_MAX - 2*a) / (a + b) ||         /* yextent */
+        height + 1 > INT_MAX / 4 / (width + 1)) /* max_dots */
+        return "Grid size must not be unreasonably large";
+    return NULL;
+}
+
+static void grid_size_octagonal2(int width, int height,
+                          int *tilesize, int *xextent, int *yextent)
+{
+    int a = OCTAGONAL2_A;
+    int b = OCTAGONAL2_B;
+
+    *tilesize = OCTAGONAL2_TILESIZE;
+    *xextent = 2*a * ((width+1)/2) + b * width + a * (height>1);
+    *yextent = 2*a * ((height+1)/2) + b * height + a * (width>1);
+}
+
+static grid *grid_new_octagonal2(int width, int height, const char *desc)
+{
+    int x, y;
+    int a = OCTAGONAL2_A;
+    int b = OCTAGONAL2_B;
+    int px, py;
+
+    tree234 *points;
+
+    grid *g = grid_empty();
+    g->tilesize = OCTAGONAL2_TILESIZE;
+
+    points = newtree234(grid_point_cmp_fn);
+
+    py = 0;
+    for (y = 0; y < height; y++) {
+        if (y%2 == 0)
+            px = 0;
+        else
+            px = a;
+        for (x = 0; x < width; x++) {
+            grid_dot *d;
+            if ((x+y)%2 == 0) {
+                /* octagon */
+                grid_face_add_new(g, 8);
+                d = grid_get_dot(g, points, px + a, py);
+                grid_face_set_dot(g, d, 0);
+                d = grid_get_dot(g, points, px + a + b, py);
+                grid_face_set_dot(g, d, 1);
+                d = grid_get_dot(g, points, px + 2*a + b, py + a);
+                grid_face_set_dot(g, d, 2);
+                d = grid_get_dot(g, points, px + 2*a + b, py + a + b);
+                grid_face_set_dot(g, d, 3);
+                d = grid_get_dot(g, points, px + a + b, py + 2*a + b);
+                grid_face_set_dot(g, d, 4);
+                d = grid_get_dot(g, points, px + a, py + 2*a + b);
+                grid_face_set_dot(g, d, 5);
+                d = grid_get_dot(g, points, px, py + a + b);
+                grid_face_set_dot(g, d, 6);
+                d = grid_get_dot(g, points, px, py + a);
+                grid_face_set_dot(g, d, 7);
+                px += 2*a+b;
+            } else {
+                /* diamond */
+                grid_face_add_new(g, 4);
+                d = grid_get_dot(g, points, px, py + a);
+                grid_face_set_dot(g, d, 0);
+                d = grid_get_dot(g, points, px + b, py + a);
+                grid_face_set_dot(g, d, 1);
+                d = grid_get_dot(g, points, px +b, py + a + b);
+                grid_face_set_dot(g, d, 2);
+                d = grid_get_dot(g, points, px, py + a + b);
+                grid_face_set_dot(g, d, 3);
+                px += b;
+            }
+        }
+        py += a+b;
+    }
+
+    freetree234(points);
+
+    grid_make_consistent(g);
+    return g;
+}
+
 #define KITE_TILESIZE 40
 /* b/a approx sqrt(3) */
 #define KITE_A 15
@@ -2495,46 +2590,46 @@ static grid *grid_new_floret(int width, int height, const char *desc)
                 continue; /* make better looking grids?  try 3x3 for instance */
 
             grid_face_add_new(g, 5);
-            d = grid_get_dot(g, points, cx        , cy        ); grid_face_set_dot(g, d, 0);
-            d = grid_get_dot(g, points, cx+2*rx   , cy+2*ry   ); grid_face_set_dot(g, d, 1);
+            d = grid_get_dot(g, points, cx        , cy        ); grid_face_set_dot(g, d, 4);
+            d = grid_get_dot(g, points, cx+2*rx   , cy+2*ry   ); grid_face_set_dot(g, d, 3);
             d = grid_get_dot(g, points, cx+2*rx+qx, cy+2*ry+qy); grid_face_set_dot(g, d, 2);
-            d = grid_get_dot(g, points, cx+2*qx+rx, cy+2*qy+ry); grid_face_set_dot(g, d, 3);
-            d = grid_get_dot(g, points, cx+2*qx   , cy+2*qy   ); grid_face_set_dot(g, d, 4);
+            d = grid_get_dot(g, points, cx+2*qx+rx, cy+2*qy+ry); grid_face_set_dot(g, d, 1);
+            d = grid_get_dot(g, points, cx+2*qx   , cy+2*qy   ); grid_face_set_dot(g, d, 0);
 
             grid_face_add_new(g, 5);
-            d = grid_get_dot(g, points, cx        , cy        ); grid_face_set_dot(g, d, 0);
-            d = grid_get_dot(g, points, cx+2*qx   , cy+2*qy   ); grid_face_set_dot(g, d, 1);
+            d = grid_get_dot(g, points, cx        , cy        ); grid_face_set_dot(g, d, 4);
+            d = grid_get_dot(g, points, cx+2*qx   , cy+2*qy   ); grid_face_set_dot(g, d, 3);
             d = grid_get_dot(g, points, cx+2*qx+px, cy+2*qy+py); grid_face_set_dot(g, d, 2);
-            d = grid_get_dot(g, points, cx+2*px+qx, cy+2*py+qy); grid_face_set_dot(g, d, 3);
-            d = grid_get_dot(g, points, cx+2*px   , cy+2*py   ); grid_face_set_dot(g, d, 4);
+            d = grid_get_dot(g, points, cx+2*px+qx, cy+2*py+qy); grid_face_set_dot(g, d, 1);
+            d = grid_get_dot(g, points, cx+2*px   , cy+2*py   ); grid_face_set_dot(g, d, 0);
 
             grid_face_add_new(g, 5);
-            d = grid_get_dot(g, points, cx        , cy        ); grid_face_set_dot(g, d, 0);
-            d = grid_get_dot(g, points, cx+2*px   , cy+2*py   ); grid_face_set_dot(g, d, 1);
+            d = grid_get_dot(g, points, cx        , cy        ); grid_face_set_dot(g, d, 4);
+            d = grid_get_dot(g, points, cx+2*px   , cy+2*py   ); grid_face_set_dot(g, d, 3);
             d = grid_get_dot(g, points, cx+2*px-rx, cy+2*py-ry); grid_face_set_dot(g, d, 2);
-            d = grid_get_dot(g, points, cx-2*rx+px, cy-2*ry+py); grid_face_set_dot(g, d, 3);
-            d = grid_get_dot(g, points, cx-2*rx   , cy-2*ry   ); grid_face_set_dot(g, d, 4);
+            d = grid_get_dot(g, points, cx-2*rx+px, cy-2*ry+py); grid_face_set_dot(g, d, 1);
+            d = grid_get_dot(g, points, cx-2*rx   , cy-2*ry   ); grid_face_set_dot(g, d, 0);
 
             grid_face_add_new(g, 5);
-            d = grid_get_dot(g, points, cx        , cy        ); grid_face_set_dot(g, d, 0);
-            d = grid_get_dot(g, points, cx-2*rx   , cy-2*ry   ); grid_face_set_dot(g, d, 1);
+            d = grid_get_dot(g, points, cx        , cy        ); grid_face_set_dot(g, d, 4);
+            d = grid_get_dot(g, points, cx-2*rx   , cy-2*ry   ); grid_face_set_dot(g, d, 3);
             d = grid_get_dot(g, points, cx-2*rx-qx, cy-2*ry-qy); grid_face_set_dot(g, d, 2);
-            d = grid_get_dot(g, points, cx-2*qx-rx, cy-2*qy-ry); grid_face_set_dot(g, d, 3);
+            d = grid_get_dot(g, points, cx-2*qx-rx, cy-2*qy-ry); grid_face_set_dot(g, d, 1);
+            d = grid_get_dot(g, points, cx-2*qx   , cy-2*qy   ); grid_face_set_dot(g, d, 0);
+
+            grid_face_add_new(g, 5);
+            d = grid_get_dot(g, points, cx        , cy        ); grid_face_set_dot(g, d, 0);
             d = grid_get_dot(g, points, cx-2*qx   , cy-2*qy   ); grid_face_set_dot(g, d, 4);
-
-            grid_face_add_new(g, 5);
-            d = grid_get_dot(g, points, cx        , cy        ); grid_face_set_dot(g, d, 0);
-            d = grid_get_dot(g, points, cx-2*qx   , cy-2*qy   ); grid_face_set_dot(g, d, 1);
-            d = grid_get_dot(g, points, cx-2*qx-px, cy-2*qy-py); grid_face_set_dot(g, d, 2);
-            d = grid_get_dot(g, points, cx-2*px-qx, cy-2*py-qy); grid_face_set_dot(g, d, 3);
-            d = grid_get_dot(g, points, cx-2*px   , cy-2*py   ); grid_face_set_dot(g, d, 4);
-
-            grid_face_add_new(g, 5);
-            d = grid_get_dot(g, points, cx        , cy        ); grid_face_set_dot(g, d, 0);
+            d = grid_get_dot(g, points, cx-2*qx-px, cy-2*qy-py); grid_face_set_dot(g, d, 3);
+            d = grid_get_dot(g, points, cx-2*px-qx, cy-2*py-qy); grid_face_set_dot(g, d, 2);
             d = grid_get_dot(g, points, cx-2*px   , cy-2*py   ); grid_face_set_dot(g, d, 1);
-            d = grid_get_dot(g, points, cx-2*px+rx, cy-2*py+ry); grid_face_set_dot(g, d, 2);
-            d = grid_get_dot(g, points, cx+2*rx-px, cy+2*ry-py); grid_face_set_dot(g, d, 3);
-            d = grid_get_dot(g, points, cx+2*rx   , cy+2*ry   ); grid_face_set_dot(g, d, 4);
+
+            grid_face_add_new(g, 5);
+            d = grid_get_dot(g, points, cx        , cy        ); grid_face_set_dot(g, d, 0);
+            d = grid_get_dot(g, points, cx-2*px   , cy-2*py   ); grid_face_set_dot(g, d, 4);
+            d = grid_get_dot(g, points, cx-2*px+rx, cy-2*py+ry); grid_face_set_dot(g, d, 3);
+            d = grid_get_dot(g, points, cx+2*rx-px, cy+2*ry-py); grid_face_set_dot(g, d, 2);
+            d = grid_get_dot(g, points, cx+2*rx   , cy+2*ry   ); grid_face_set_dot(g, d, 1);
         }
     }
 
@@ -3028,6 +3123,155 @@ static grid *grid_new_compassdodecagonal(int width, int height, const char *desc
 }
 
 /*
+ * The Altair tiling is based on a square lattice of regular octagons.
+ * Two regular hexagons join each pair of neighbouring octagons. Each
+ * square hole in that lattice contains a square and four heptagons, and
+ * the four remaining gaps around each octagon are pentagons. Thus a
+ * repeat unit contains 14 faces: one square, four heptagons, one
+ * octagon, four hexagons and four pentagons.
+ *
+ * A is the side length of the regular polygons. D and H approximate
+ * A/sqrt(2) and A*sqrt(3)/2 respectively. With A=82, D=58 and H=71,
+ * both approximations have denominator 41, and all the edges of the
+ * octagons and hexagons differ in length by less than 0.03%.
+ *
+ * The lattice pitch is the distance across an octagon plus the heights
+ * of two hexagons. Q is half the side of the central square, and R is
+ * the radial coordinate of the outer heptagon corners where they meet.
+ * These two lengths determine the slightly irregular pentagons and
+ * heptagons which close the gaps. Every shared vertex is calculated
+ * from the same integer expressions, so adjacent faces join exactly.
+ */
+#define ALTAIR_TILESIZE 82
+#define ALTAIR_A 82
+#define ALTAIR_D 58
+#define ALTAIR_H 71
+#define ALTAIR_Q 36
+#define ALTAIR_R 82
+#define ALTAIR_PITCH (ALTAIR_A + 2*ALTAIR_D + 4*ALTAIR_H)
+#define ALTAIR_OCT_RADIUS (ALTAIR_A/2 + ALTAIR_D)
+#define ALTAIR_MARGIN (ALTAIR_PITCH/2 - ALTAIR_A/2)
+
+static const char *grid_validate_params_altair(int width, int height)
+{
+    if (width > (INT_MAX - ALTAIR_MARGIN) / ALTAIR_PITCH || /* xextent */
+        height > (INT_MAX - ALTAIR_MARGIN) / ALTAIR_PITCH || /* yextent */
+        width > INT_MAX / 84 / height) /* max_dots, max_edges */
+        return "Grid size must not be unreasonably large";
+    return NULL;
+}
+
+static void grid_size_altair(int width, int height,
+                             int *tilesize, int *xextent, int *yextent)
+{
+    *tilesize = ALTAIR_TILESIZE;
+    *xextent = ALTAIR_PITCH * width + ALTAIR_MARGIN;
+    *yextent = ALTAIR_PITCH * height + ALTAIR_MARGIN;
+}
+
+static void grid_altair_add_face(grid *g, tree234 *points, int cx, int cy,
+                                 const int (*coords)[2], int n, int rotation)
+{
+    int i;
+
+    assert(rotation >= 0 && rotation < 4);
+    grid_face_add_new(g, n);
+    for (i = 0; i < n; i++) {
+        int x = coords[i][0], y = coords[i][1], tmp;
+        grid_dot *d;
+
+        switch (rotation) {
+        case 0:
+            break;
+        case 1:
+            tmp = x; x = -y; y = tmp;
+            break;
+        case 2:
+            x = -x; y = -y;
+            break;
+        case 3:
+            tmp = x; x = y; y = -tmp;
+            break;
+        }
+
+        d = grid_get_dot(g, points, cx + x, cy + y);
+        grid_face_set_dot(g, d, i);
+    }
+}
+
+static grid *grid_new_altair(int width, int height, const char *desc)
+{
+    static const int square[4][2] = {
+        {-ALTAIR_Q, -ALTAIR_Q}, { ALTAIR_Q, -ALTAIR_Q},
+        { ALTAIR_Q,  ALTAIR_Q}, {-ALTAIR_Q,  ALTAIR_Q}
+    };
+    static const int heptagon[7][2] = {
+        {ALTAIR_Q, -ALTAIR_Q},
+        {ALTAIR_R, -ALTAIR_R},
+        {ALTAIR_PITCH/2 - ALTAIR_A, -ALTAIR_H},
+        {ALTAIR_PITCH/2 - ALTAIR_A/2, 0},
+        {ALTAIR_PITCH/2 - ALTAIR_A, ALTAIR_H},
+        {ALTAIR_R, ALTAIR_R},
+        {ALTAIR_Q, ALTAIR_Q}
+    };
+    static const int octagon[8][2] = {
+        {-ALTAIR_A/2, -ALTAIR_OCT_RADIUS},
+        { ALTAIR_A/2, -ALTAIR_OCT_RADIUS},
+        { ALTAIR_OCT_RADIUS, -ALTAIR_A/2},
+        { ALTAIR_OCT_RADIUS,  ALTAIR_A/2},
+        { ALTAIR_A/2,  ALTAIR_OCT_RADIUS},
+        {-ALTAIR_A/2,  ALTAIR_OCT_RADIUS},
+        {-ALTAIR_OCT_RADIUS,  ALTAIR_A/2},
+        {-ALTAIR_OCT_RADIUS, -ALTAIR_A/2}
+    };
+    static const int hexagon[6][2] = {
+        {-ALTAIR_OCT_RADIUS - ALTAIR_H, -ALTAIR_A},
+        {-ALTAIR_OCT_RADIUS, -ALTAIR_A/2},
+        {-ALTAIR_OCT_RADIUS, ALTAIR_A/2},
+        {-ALTAIR_OCT_RADIUS - ALTAIR_H, ALTAIR_A},
+        {-ALTAIR_OCT_RADIUS - 2*ALTAIR_H, ALTAIR_A/2},
+        {-ALTAIR_OCT_RADIUS - 2*ALTAIR_H, -ALTAIR_A/2}
+    };
+    static const int pentagon[5][2] = {
+        {-ALTAIR_A/2, -ALTAIR_OCT_RADIUS},
+        {-ALTAIR_OCT_RADIUS, -ALTAIR_A/2},
+        {ALTAIR_H - ALTAIR_PITCH/2, -ALTAIR_A},
+        {ALTAIR_R - ALTAIR_PITCH/2, ALTAIR_R - ALTAIR_PITCH/2},
+        {-ALTAIR_A, ALTAIR_H - ALTAIR_PITCH/2}
+    };
+
+    int x, y, k;
+    tree234 *points;
+    grid *g = grid_empty();
+
+    g->tilesize = ALTAIR_TILESIZE;
+    points = newtree234(grid_point_cmp_fn);
+
+    for (y = 0; y < height; y++) {
+        for (x = 0; x < width; x++) {
+            int cx = ALTAIR_PITCH * x + ALTAIR_MARGIN;
+            int cy = ALTAIR_PITCH * y + ALTAIR_MARGIN;
+            int ox = cx + ALTAIR_PITCH/2;
+            int oy = cy + ALTAIR_PITCH/2;
+
+            grid_altair_add_face(g, points, cx, cy, square, 4, 0);
+            for (k = 0; k < 4; k++)
+                grid_altair_add_face(g, points, cx, cy, heptagon, 7, k);
+
+            grid_altair_add_face(g, points, ox, oy, octagon, 8, 0);
+            for (k = 0; k < 4; k++) {
+                grid_altair_add_face(g, points, ox, oy, hexagon, 6, k);
+                grid_altair_add_face(g, points, ox, oy, pentagon, 5, k);
+            }
+        }
+    }
+
+    freetree234(points);
+    grid_make_consistent(g);
+    return g;
+}
+
+/*
  * Penrose tilings. For historical reasons, we support two totally
  * different generation algorithms: the legacy one is only supported
  * by grid_new_penrose, for backwards compatibility with game
@@ -3397,7 +3641,7 @@ static void grid_penrose_callback(void *vctx, const int *coords)
                 coords[4*i+3] * ctx->yunit, 5),
             coords[4*i+0] * ctx->xunit + n_times_root_k(
                 coords[4*i+1] * ctx->xunit, 5));
-        grid_face_set_dot(ctx->g, d, i);
+        grid_face_set_dot(ctx->g, d, 3-i);
     }
 }
 
